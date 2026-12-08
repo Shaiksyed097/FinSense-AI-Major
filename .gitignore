@@ -50,3 +50,6 @@ runs/
 
 # Reproducible synthetic datasets
 data/synthetic/*.csv
+
+# Reproducible model-ready datasets
+data/processed/*.csv

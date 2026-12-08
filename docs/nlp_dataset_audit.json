@@ -1,0 +1,52 @@
+{
+  "source_records": 60000,
+  "eligible_after_normalization": 56783,
+  "conflicting_records_excluded": 0,
+  "reserved_merchant_groups": 77,
+  "partition_counts": {
+    "train": 34683,
+    "validation": 7187,
+    "test": 7015,
+    "unseen_merchant_test": 6176
+  },
+  "category_coverage": {
+    "train": 20,
+    "validation": 20,
+    "test": 20,
+    "unseen_merchant_test": 20
+  },
+  "overlap_report": {
+    "train_vs_validation": {
+      "production_text_overlap": 0,
+      "merchant_group_overlap": 497
+    },
+    "train_vs_test": {
+      "production_text_overlap": 0,
+      "merchant_group_overlap": 498
+    },
+    "train_vs_unseen_merchant_test": {
+      "production_text_overlap": 0,
+      "merchant_group_overlap": 0
+    },
+    "validation_vs_test": {
+      "production_text_overlap": 0,
+      "merchant_group_overlap": 497
+    },
+    "validation_vs_unseen_merchant_test": {
+      "production_text_overlap": 0,
+      "merchant_group_overlap": 0
+    },
+    "test_vs_unseen_merchant_test": {
+      "production_text_overlap": 0,
+      "merchant_group_overlap": 0
+    }
+  },
+  "model_input": "model_text",
+  "target": "category_id",
+  "limitations": [
+    "All evaluation data remains synthetic.",
+    "Unseen merchant groups do not imply unseen contexts.",
+    "Merchant visibility is based on generator metadata.",
+    "Template and context family independence is not guaranteed."
+  ]
+}
