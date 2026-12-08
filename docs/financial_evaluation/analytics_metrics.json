@@ -1,0 +1,56 @@
+{
+  "accounts": 100,
+  "transactions": 99450,
+  "anomaly_detection": {
+    "records": 24317,
+    "actual_positives": 171,
+    "predicted_positives": 571,
+    "precision": 0.29246935201401053,
+    "recall": 0.9766081871345029,
+    "f1": 0.4501347708894879,
+    "confusion_matrix": [
+      [
+        23742,
+        404
+      ],
+      [
+        4,
+        167
+      ]
+    ]
+  },
+  "recurring_detection": {
+    "records": 99450,
+    "actual_positives": 12480,
+    "predicted_positives": 12480,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "confusion_matrix": [
+      [
+        86970,
+        0
+      ],
+      [
+        0,
+        12480
+      ]
+    ]
+  },
+  "forecasting": {
+    "evaluated_accounts": 100,
+    "mean_account_holdout_mae": 16157.1968,
+    "selected_model_counts": {
+      "seasonal_naive": 27,
+      "moving_average_3": 32,
+      "linear_trend": 41
+    }
+  },
+  "limitations": [
+    "Synthetic ledger evaluation only.",
+    "Anomaly evaluation uses future debit transactions.",
+    "Recurring evaluation is retrospective.",
+    "Forecast evaluation uses rolling one-month predictions.",
+    "Anomaly flags do not establish fraud."
+  ]
+}

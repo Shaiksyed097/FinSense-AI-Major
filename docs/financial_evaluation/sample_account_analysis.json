@@ -1,0 +1,321 @@
+{
+  "account_id": "LEDGER-0001",
+  "flagged_anomalies": [
+    {
+      "transaction_id": "FIN-00000754",
+      "merchant": "Swiggy",
+      "category": "Food & Dining",
+      "amount": 115.83,
+      "anomaly_score": 0.010985216724145208,
+      "amount_to_category_median": 0.37,
+      "is_flagged": true,
+      "reasons": [
+        "ISOLATION_FOREST_OUTLIER"
+      ],
+      "status": "REVIEW_RECOMMENDED"
+    },
+    {
+      "transaction_id": "FIN-00000755",
+      "merchant": "Swiggy",
+      "category": "Food & Dining",
+      "amount": 98.9,
+      "anomaly_score": 0.022696840293120357,
+      "amount_to_category_median": 0.32,
+      "is_flagged": true,
+      "reasons": [
+        "ISOLATION_FOREST_OUTLIER"
+      ],
+      "status": "REVIEW_RECOMMENDED"
+    },
+    {
+      "transaction_id": "FIN-00000774",
+      "merchant": "Electricity Board",
+      "category": "Utilities",
+      "amount": 2475.56,
+      "anomaly_score": 0.06087530655607032,
+      "amount_to_category_median": 4.07,
+      "is_flagged": true,
+      "reasons": [
+        "ISOLATION_FOREST_OUTLIER"
+      ],
+      "status": "REVIEW_RECOMMENDED"
+    },
+    {
+      "transaction_id": "FIN-00000802",
+      "merchant": "House Rent",
+      "category": "Rent & Housing",
+      "amount": 7804.0,
+      "anomaly_score": 0.0183333020152322,
+      "amount_to_category_median": 1.0,
+      "is_flagged": true,
+      "reasons": [
+        "ISOLATION_FOREST_OUTLIER"
+      ],
+      "status": "REVIEW_RECOMMENDED"
+    },
+    {
+      "transaction_id": "FIN-00000898",
+      "merchant": "Electricity Board",
+      "category": "Utilities",
+      "amount": 2190.99,
+      "anomaly_score": 0.028793945814016952,
+      "amount_to_category_median": 3.6,
+      "is_flagged": true,
+      "reasons": [
+        "ISOLATION_FOREST_OUTLIER"
+      ],
+      "status": "REVIEW_RECOMMENDED"
+    },
+    {
+      "transaction_id": "FIN-00000968",
+      "merchant": "Electricity Board",
+      "category": "Utilities",
+      "amount": 1964.86,
+      "anomaly_score": 0.045236222906912316,
+      "amount_to_category_median": 3.23,
+      "is_flagged": true,
+      "reasons": [
+        "ISOLATION_FOREST_OUTLIER"
+      ],
+      "status": "REVIEW_RECOMMENDED"
+    }
+  ],
+  "recurring_payments": [
+    {
+      "merchant": "Employer Payroll",
+      "category": "Salary & Income",
+      "transaction_type": "CREDIT",
+      "frequency": "MONTHLY",
+      "occurrences": 24,
+      "typical_amount": 37059.9,
+      "amount_variability": 0.0244,
+      "payment_type": "FIXED_AMOUNT",
+      "regularity_score": 1.0,
+      "last_payment": "2026-11-01",
+      "estimated_next_payment": "2026-12-01",
+      "transaction_ids": [
+        "FIN-00000001",
+        "FIN-00000046",
+        "FIN-00000083",
+        "FIN-00000125",
+        "FIN-00000168",
+        "FIN-00000202",
+        "FIN-00000237",
+        "FIN-00000277",
+        "FIN-00000309",
+        "FIN-00000351",
+        "FIN-00000391",
+        "FIN-00000441",
+        "FIN-00000486",
+        "FIN-00000522",
+        "FIN-00000565",
+        "FIN-00000616",
+        "FIN-00000662",
+        "FIN-00000707",
+        "FIN-00000752",
+        "FIN-00000795",
+        "FIN-00000833",
+        "FIN-00000878",
+        "FIN-00000918",
+        "FIN-00000950"
+      ]
+    },
+    {
+      "merchant": "House Rent",
+      "category": "Rent & Housing",
+      "transaction_type": "DEBIT",
+      "frequency": "MONTHLY",
+      "occurrences": 24,
+      "typical_amount": 7804.0,
+      "amount_variability": 0.0,
+      "payment_type": "FIXED_AMOUNT",
+      "regularity_score": 1.0,
+      "last_payment": "2026-11-05",
+      "estimated_next_payment": "2026-12-05",
+      "transaction_ids": [
+        "FIN-00000005",
+        "FIN-00000048",
+        "FIN-00000091",
+        "FIN-00000130",
+        "FIN-00000172",
+        "FIN-00000205",
+        "FIN-00000242",
+        "FIN-00000282",
+        "FIN-00000320",
+        "FIN-00000355",
+        "FIN-00000396",
+        "FIN-00000449",
+        "FIN-00000492",
+        "FIN-00000531",
+        "FIN-00000569",
+        "FIN-00000620",
+        "FIN-00000667",
+        "FIN-00000714",
+        "FIN-00000759",
+        "FIN-00000802",
+        "FIN-00000837",
+        "FIN-00000885",
+        "FIN-00000924",
+        "FIN-00000956"
+      ]
+    },
+    {
+      "merchant": "Electricity Board",
+      "category": "Utilities",
+      "transaction_type": "DEBIT",
+      "frequency": "MONTHLY",
+      "occurrences": 24,
+      "typical_amount": 1800.74,
+      "amount_variability": 0.2973,
+      "payment_type": "VARIABLE_AMOUNT",
+      "regularity_score": 1.0,
+      "last_payment": "2026-11-15",
+      "estimated_next_payment": "2026-12-15",
+      "transaction_ids": [
+        "FIN-00000021",
+        "FIN-00000064",
+        "FIN-00000105",
+        "FIN-00000138",
+        "FIN-00000183",
+        "FIN-00000219",
+        "FIN-00000253",
+        "FIN-00000293",
+        "FIN-00000332",
+        "FIN-00000372",
+        "FIN-00000415",
+        "FIN-00000471",
+        "FIN-00000507",
+        "FIN-00000545",
+        "FIN-00000589",
+        "FIN-00000638",
+        "FIN-00000685",
+        "FIN-00000729",
+        "FIN-00000774",
+        "FIN-00000816",
+        "FIN-00000858",
+        "FIN-00000898",
+        "FIN-00000933",
+        "FIN-00000968"
+      ]
+    },
+    {
+      "merchant": "Netflix",
+      "category": "Subscriptions",
+      "transaction_type": "DEBIT",
+      "frequency": "MONTHLY",
+      "occurrences": 24,
+      "typical_amount": 499.0,
+      "amount_variability": 0.0,
+      "payment_type": "FIXED_AMOUNT",
+      "regularity_score": 1.0,
+      "last_payment": "2026-11-12",
+      "estimated_next_payment": "2026-12-12",
+      "transaction_ids": [
+        "FIN-00000014",
+        "FIN-00000060",
+        "FIN-00000101",
+        "FIN-00000135",
+        "FIN-00000178",
+        "FIN-00000212",
+        "FIN-00000250",
+        "FIN-00000292",
+        "FIN-00000330",
+        "FIN-00000366",
+        "FIN-00000407",
+        "FIN-00000467",
+        "FIN-00000503",
+        "FIN-00000542",
+        "FIN-00000584",
+        "FIN-00000630",
+        "FIN-00000681",
+        "FIN-00000722",
+        "FIN-00000770",
+        "FIN-00000811",
+        "FIN-00000851",
+        "FIN-00000893",
+        "FIN-00000932",
+        "FIN-00000963"
+      ]
+    },
+    {
+      "merchant": "Jio",
+      "category": "Utilities",
+      "transaction_type": "DEBIT",
+      "frequency": "MONTHLY",
+      "occurrences": 24,
+      "typical_amount": 299.0,
+      "amount_variability": 0.0,
+      "payment_type": "FIXED_AMOUNT",
+      "regularity_score": 1.0,
+      "last_payment": "2026-11-18",
+      "estimated_next_payment": "2026-12-18",
+      "transaction_ids": [
+        "FIN-00000026",
+        "FIN-00000068",
+        "FIN-00000113",
+        "FIN-00000143",
+        "FIN-00000186",
+        "FIN-00000222",
+        "FIN-00000257",
+        "FIN-00000298",
+        "FIN-00000334",
+        "FIN-00000377",
+        "FIN-00000419",
+        "FIN-00000476",
+        "FIN-00000511",
+        "FIN-00000551",
+        "FIN-00000594",
+        "FIN-00000642",
+        "FIN-00000688",
+        "FIN-00000732",
+        "FIN-00000781",
+        "FIN-00000822",
+        "FIN-00000862",
+        "FIN-00000905",
+        "FIN-00000938",
+        "FIN-00000973"
+      ]
+    }
+  ],
+  "forecast": {
+    "status": "FORECAST_AVAILABLE",
+    "selected_model": "seasonal_naive",
+    "historical_months": 24,
+    "validation_metrics": {
+      "moving_average_3": {
+        "validation_mae": 5693.50814814815,
+        "validation_months": 9
+      },
+      "linear_trend": {
+        "validation_mae": 6318.389124117829,
+        "validation_months": 9
+      },
+      "seasonal_naive": {
+        "validation_mae": 3743.044444444444,
+        "validation_months": 9
+      }
+    },
+    "holdout_mae": 5511.13,
+    "holdout_months": 3,
+    "forecast": [
+      {
+        "month": "2026-12",
+        "predicted_debits": 47043.63
+      },
+      {
+        "month": "2027-01",
+        "predicted_debits": 27504.55
+      },
+      {
+        "month": "2027-02",
+        "predicted_debits": 31290.83
+      }
+    ],
+    "limitations": [
+      "Forecasts estimate total debits.",
+      "Complete monthly statements are assumed.",
+      "Future unusual spending cannot be predicted reliably.",
+      "No statistically calibrated prediction intervals."
+    ]
+  }
+}
