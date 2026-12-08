@@ -1,0 +1,59 @@
+{
+    "project": "FinSense AI 2.0",
+    "phase": "Database and Authentication",
+    "generated_at": "2026-12-08T17:22:39.991056+00:00",
+    "database_engine": "sqlite",
+    "database_tables": [
+        "accounts",
+        "alembic_version",
+        "audit_logs",
+        "classification_reviews",
+        "statements",
+        "transactions",
+        "users"
+    ],
+    "application_table_count": 6,
+    "migration_revision": "9357c33ef79e",
+    "authentication": {
+        "password_hashing": "Argon2id",
+        "token_standard": "JWT",
+        "token_algorithm": "HS256",
+        "access_token_expiry_minutes": 30,
+        "roles": [
+            "USER",
+            "ADMIN"
+        ]
+    },
+    "test_results": {
+        "total": 77,
+        "passed": 77,
+        "failed": 0,
+        "errors": 0,
+        "skipped": 0,
+        "pass_rate_percent": 100.0,
+        "duration_seconds": 22.88
+    },
+    "verified_capabilities": [
+        "Secure password hashing",
+        "JWT authentication",
+        "Expired token rejection",
+        "Role-based access checks",
+        "Account ownership isolation",
+        "Transaction ownership isolation",
+        "Exact monetary storage",
+        "Statement ingestion",
+        "Identical statement duplicate prevention",
+        "Manual classification correction",
+        "Classification review history",
+        "Financial analytics integration",
+        "Audit event persistence"
+    ],
+    "remaining_limitations": [
+        "PostgreSQL deployment not yet tested",
+        "Login rate limiting not implemented",
+        "No refresh token or token revocation mechanism",
+        "Overlapping statement deduplication not implemented",
+        "Concurrent classification corrections not tested",
+        "REST API integration pending"
+    ]
+}
