@@ -1,0 +1,135 @@
+{
+  "Food & Dining": {
+    "precision": 0.9635036496350365,
+    "recall": 0.9388335704125178,
+    "f1-score": 0.9510086455331412,
+    "support": 703.0
+  },
+  "Travel & Transport": {
+    "precision": 0.9539078156312625,
+    "recall": 0.9296875,
+    "f1-score": 0.9416419386745796,
+    "support": 512.0
+  },
+  "EMI & Loans": {
+    "precision": 0.9845679012345679,
+    "recall": 0.9579579579579579,
+    "f1-score": 0.9710806697108066,
+    "support": 333.0
+  },
+  "Investment": {
+    "precision": 0.9841269841269841,
+    "recall": 0.8288770053475936,
+    "f1-score": 0.8998548621190131,
+    "support": 374.0
+  },
+  "Shopping": {
+    "precision": 0.9134948096885813,
+    "recall": 0.9263157894736842,
+    "f1-score": 0.9198606271777003,
+    "support": 570.0
+  },
+  "Groceries": {
+    "precision": 0.9893390191897654,
+    "recall": 0.8498168498168498,
+    "f1-score": 0.9142857142857143,
+    "support": 546.0
+  },
+  "Healthcare": {
+    "precision": 0.995575221238938,
+    "recall": 0.87890625,
+    "f1-score": 0.9336099585062241,
+    "support": 256.0
+  },
+  "Education": {
+    "precision": 0.950920245398773,
+    "recall": 0.9144542772861357,
+    "f1-score": 0.9323308270676691,
+    "support": 339.0
+  },
+  "Entertainment": {
+    "precision": 0.9957264957264957,
+    "recall": 0.8262411347517731,
+    "f1-score": 0.9031007751937985,
+    "support": 282.0
+  },
+  "Utilities": {
+    "precision": 0.9854368932038835,
+    "recall": 0.9082774049217002,
+    "f1-score": 0.9452852153667055,
+    "support": 447.0
+  },
+  "Rent & Housing": {
+    "precision": 0.992,
+    "recall": 0.9051094890510949,
+    "f1-score": 0.9465648854961832,
+    "support": 274.0
+  },
+  "Salary & Income": {
+    "precision": 0.9035087719298246,
+    "recall": 1.0,
+    "f1-score": 0.9493087557603687,
+    "support": 309.0
+  },
+  "Insurance": {
+    "precision": 0.9891891891891892,
+    "recall": 0.915,
+    "f1-score": 0.9506493506493506,
+    "support": 200.0
+  },
+  "Subscriptions": {
+    "precision": 0.9823943661971831,
+    "recall": 0.9269102990033222,
+    "f1-score": 0.9538461538461539,
+    "support": 301.0
+  },
+  "Fuel": {
+    "precision": 1.0,
+    "recall": 0.9121621621621622,
+    "f1-score": 0.9540636042402827,
+    "support": 296.0
+  },
+  "Personal Care": {
+    "precision": 0.36713286713286714,
+    "recall": 0.967741935483871,
+    "f1-score": 0.532319391634981,
+    "support": 217.0
+  },
+  "Transfers": {
+    "precision": 0.9771428571428571,
+    "recall": 0.9293478260869565,
+    "f1-score": 0.9526462395543176,
+    "support": 368.0
+  },
+  "Cash Withdrawal": {
+    "precision": 1.0,
+    "recall": 0.9953488372093023,
+    "f1-score": 0.9976689976689976,
+    "support": 215.0
+  },
+  "Refunds": {
+    "precision": 0.9795918367346939,
+    "recall": 0.9320388349514563,
+    "f1-score": 0.9552238805970149,
+    "support": 206.0
+  },
+  "Bank Charges": {
+    "precision": 0.9366197183098591,
+    "recall": 0.9962546816479401,
+    "f1-score": 0.9655172413793104,
+    "support": 267.0
+  },
+  "accuracy": 0.9186029935851746,
+  "macro avg": {
+    "precision": 0.9422089320855381,
+    "recall": 0.9219640902782158,
+    "f1-score": 0.9234933867231157,
+    "support": 7015.0
+  },
+  "weighted avg": {
+    "precision": 0.9504938757943966,
+    "recall": 0.9186029935851746,
+    "f1-score": 0.9285656242217041,
+    "support": 7015.0
+  }
+}

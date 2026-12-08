@@ -1,0 +1,31 @@
+transaction_id,model_text,category,category_id,predicted_category_id,predicted_category
+TXN000002369,bank internal cr merovai central services,Refunds,18,11,Salary & Income
+TXN000002370,dr via upi for delvora crets online,Education,7,9,Utilities
+TXN000006072,card dr galvessa groev online,Shopping,4,12,Insurance
+TXN000008494,card dr indraprsatha gas,Fuel,14,9,Utilities
+TXN000012654,dr via upi for amlora field online,Education,7,12,Insurance
+TXN000012883,neft calvora piont cr,Insurance,12,11,Salary & Income
+TXN000014151,upi gavlessa vista services dr,Subscriptions,13,18,Refunds
+TXN000016679,card dr velmora poitn services,Education,7,1,Travel & Transport
+TXN000019406,card ferovia par,Groceries,5,9,Utilities
+TXN000021768,upi dr delovra fi,Groceries,5,7,Education
+TXN000027324,upi dr delvora crets services bank,Education,7,9,Utilities
+TXN000028233,card cirevia piont dr,Education,7,13,Subscriptions
+TXN000031503,card zenvora crset services dr,Food & Dining,0,9,Utilities
+TXN000032625,upi elvanta gate dr,Personal Care,15,4,Shopping
+TXN000033455,upi dr solvanat point,Insurance,12,0,Food & Dining
+TXN000034914,upi dr velmora fiedl online,Groceries,5,7,Education
+TXN000034938,card dr airetl,Utilities,9,1,Travel & Transport
+TXN000035326,upi dr airetl,Utilities,9,1,Travel & Transport
+TXN000036208,neft joventra poitn dr,Investment,3,11,Salary & Income
+TXN000036742,card solvanta poitn online dr,Insurance,12,1,Travel & Transport
+TXN000038968,card dr solvanta conrer online,Food & Dining,0,9,Utilities
+TXN000041317,neft dr nvoentra crest,Rent & Housing,10,16,Transfers
+TXN000042624,upi avirex square services dr,Rent & Housing,10,4,Shopping
+TXN000042794,bank internal brivanta vlaley online dr,EMI & Loans,2,3,Investment
+TXN000043326,bank internal cr ferovia grove services,Refunds,18,11,Salary & Income
+TXN000052340,upi dr delvroa nest online,Rent & Housing,10,5,Groceries
+TXN000053686,upi helvora squa,Education,7,5,Groceries
+TXN000054729,card dr orveanta nest,Investment,3,5,Groceries
+TXN000055362,samrt card recharge upi dr,Travel & Transport,1,9,Utilities
+TXN000058514,upi dr orevlla gate services,Shopping,4,8,Entertainment

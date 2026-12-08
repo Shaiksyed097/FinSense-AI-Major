@@ -1,0 +1,29 @@
+transaction_id,model_text,category,category_id,predicted_category_id,predicted_category
+TXN000002754,card dr nxelora hub online,Utilities,9,10,Rent & Housing
+TXN000004929,serivce renewal upi dr,Utilities,9,13,Subscriptions
+TXN000009118,joventra park card dr,Insurance,12,8,Entertainment
+TXN000010659,bank upi dr moive ticket,Entertainment,8,1,Travel & Transport
+TXN000010817,groww neft cr,Investment,3,11,Salary & Income
+TXN000012115,joventra brigde services upi dr,Groceries,5,6,Healthcare
+TXN000015491,bank internal savings interes,Salary & Income,11,16,Transfers
+TXN000016269,helvoar grove online card dr,Groceries,5,8,Entertainment
+TXN000016436,bank card hevlora grove online dr,Groceries,5,1,Travel & Transport
+TXN000017387,upi dr orvella fiel,Food & Dining,0,14,Fuel
+TXN000022773,upi zenliva cicrle online dr,Travel & Transport,1,14,Fuel
+TXN000022813,neft cr groww,Investment,3,11,Salary & Income
+TXN000023079,mediicne purchase card dr,Healthcare,6,4,Shopping
+TXN000024709,card noventra piont dr,Entertainment,8,13,Subscriptions
+TXN000029374,card inidgo dr,Travel & Transport,1,6,Healthcare
+TXN000029785,upi dr payment for food s,Groceries,5,0,Food & Dining
+TXN000029883,upi orvella croner services dr,Travel & Transport,1,2,EMI & Loans
+TXN000030967,upi dr joventra park,Insurance,12,8,Entertainment
+TXN000032150,card evlanta peak services dr,Shopping,4,12,Insurance
+TXN000036895,upi dr lumerta bay online,Fuel,14,6,Healthcare
+TXN000042480,card feroiva bridge services,Healthcare,6,8,Entertainment
+TXN000044645,upi dr won,Entertainment,8,9,Utilities
+TXN000048449,dr via card for zenliva peak services,Investment,3,5,Groceries
+TXN000051870,nach elvanta nest dr,Insurance,12,2,EMI & Loans
+TXN000053778,upi dr merovia,Groceries,5,0,Food & Dining
+TXN000055041,card dr dariy counter purchase,Groceries,5,4,Shopping
+TXN000055748,bank internal cr phoneep,Refunds,18,11,Salary & Income
+TXN000057260,card dr trviora valley online,Travel & Transport,1,0,Food & Dining

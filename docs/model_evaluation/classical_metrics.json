@@ -1,0 +1,175 @@
+{
+  "model_version": "2.0.0",
+  "nlp_version": "2.0.0",
+  "random_seed": 42,
+  "selected_model": "linear_svm",
+  "selection_metric": "validation_macro_f1",
+  "categories": [
+    "Food & Dining",
+    "Travel & Transport",
+    "EMI & Loans",
+    "Investment",
+    "Shopping",
+    "Groceries",
+    "Healthcare",
+    "Education",
+    "Entertainment",
+    "Utilities",
+    "Rent & Housing",
+    "Salary & Income",
+    "Insurance",
+    "Subscriptions",
+    "Fuel",
+    "Personal Care",
+    "Transfers",
+    "Cash Withdrawal",
+    "Refunds",
+    "Bank Charges"
+  ],
+  "training_records": 34683,
+  "validation_records": 7187,
+  "results": {
+    "naive_bayes": {
+      "training_seconds": 5.020372300001327,
+      "artifact_size_mb": 1.0770626068115234,
+      "validation": {
+        "records": 7187,
+        "accuracy": 0.9826074857381383,
+        "macro_precision": 0.9864832020302412,
+        "macro_recall": 0.9809370183591797,
+        "macro_f1": 0.9835597692860398,
+        "weighted_f1": 0.9825967727189663,
+        "batch_inference_seconds": 1.0357256999996025,
+        "milliseconds_per_record": 0.1441109920689582
+      },
+      "test": {
+        "records": 7015,
+        "accuracy": 0.9828937990021382,
+        "macro_precision": 0.9868259584463358,
+        "macro_recall": 0.9815045700949314,
+        "macro_f1": 0.9840453211088865,
+        "weighted_f1": 0.9828687707784879,
+        "batch_inference_seconds": 1.1515841000000364,
+        "milliseconds_per_record": 0.16416024233785267
+      },
+      "unseen_merchant_test": {
+        "records": 6176,
+        "accuracy": 0.9096502590673575,
+        "macro_precision": 0.9145459474621989,
+        "macro_recall": 0.9087867536274585,
+        "macro_f1": 0.9109235916754445,
+        "weighted_f1": 0.9097148691582346,
+        "batch_inference_seconds": 1.0902481000011903,
+        "milliseconds_per_record": 0.17652980893801656
+      }
+    },
+    "logistic_regression": {
+      "training_seconds": 15.410579100000177,
+      "artifact_size_mb": 1.7604055404663086,
+      "validation": {
+        "records": 7187,
+        "accuracy": 0.9887296507583136,
+        "macro_precision": 0.9885152319951978,
+        "macro_recall": 0.9890334219187409,
+        "macro_f1": 0.9887136073554631,
+        "weighted_f1": 0.9887144800521471,
+        "batch_inference_seconds": 1.0895709000033094,
+        "milliseconds_per_record": 0.1516030193409363
+      },
+      "test": {
+        "records": 7015,
+        "accuracy": 0.9877405559515324,
+        "macro_precision": 0.9887589675220807,
+        "macro_recall": 0.9879518545597212,
+        "macro_f1": 0.9883177210657411,
+        "weighted_f1": 0.9877292855667745,
+        "batch_inference_seconds": 1.1051423999997496,
+        "milliseconds_per_record": 0.15753990021379183
+      },
+      "unseen_merchant_test": {
+        "records": 6176,
+        "accuracy": 0.9182318652849741,
+        "macro_precision": 0.9204177496342586,
+        "macro_recall": 0.9213125103007987,
+        "macro_f1": 0.9201961936504949,
+        "weighted_f1": 0.9184437786943809,
+        "batch_inference_seconds": 1.0560661000017717,
+        "milliseconds_per_record": 0.17099515867904336
+      }
+    },
+    "linear_svm": {
+      "training_seconds": 21.91218089999893,
+      "artifact_size_mb": 3.447193145751953,
+      "validation": {
+        "records": 7187,
+        "accuracy": 0.996104076805343,
+        "macro_precision": 0.9960337701912471,
+        "macro_recall": 0.9961944292240569,
+        "macro_f1": 0.9961084932374824,
+        "weighted_f1": 0.9961030807398825,
+        "batch_inference_seconds": 1.0762469000001147,
+        "milliseconds_per_record": 0.14974911646029146
+      },
+      "test": {
+        "records": 7015,
+        "accuracy": 0.9957234497505346,
+        "macro_precision": 0.9960196841450752,
+        "macro_recall": 0.9954354043691239,
+        "macro_f1": 0.9957187983049277,
+        "weighted_f1": 0.9957233095385106,
+        "batch_inference_seconds": 1.1507572000009532,
+        "milliseconds_per_record": 0.1640423663579406
+      },
+      "unseen_merchant_test": {
+        "records": 6176,
+        "accuracy": 0.9295660621761658,
+        "macro_precision": 0.9293906447619493,
+        "macro_recall": 0.9313072529725359,
+        "macro_f1": 0.929949177238554,
+        "weighted_f1": 0.9297493565990813,
+        "batch_inference_seconds": 0.9823971999976493,
+        "milliseconds_per_record": 0.1590669041446971
+      }
+    },
+    "random_forest": {
+      "training_seconds": 13.235881500000687,
+      "artifact_size_mb": 6.329316139221191,
+      "validation": {
+        "records": 7187,
+        "accuracy": 0.9074718241268958,
+        "macro_precision": 0.9423471558257475,
+        "macro_recall": 0.9113540409547609,
+        "macro_f1": 0.916043351581135,
+        "weighted_f1": 0.9214592017540132,
+        "batch_inference_seconds": 1.358245999999781,
+        "milliseconds_per_record": 0.1889865034089023
+      },
+      "test": {
+        "records": 7015,
+        "accuracy": 0.9186029935851746,
+        "macro_precision": 0.9422089320855381,
+        "macro_recall": 0.9219640902782158,
+        "macro_f1": 0.9234933867231157,
+        "weighted_f1": 0.9285656242217041,
+        "batch_inference_seconds": 1.2843050000010408,
+        "milliseconds_per_record": 0.18307982893813837
+      },
+      "unseen_merchant_test": {
+        "records": 6176,
+        "accuracy": 0.8740284974093264,
+        "macro_precision": 0.9128315414490562,
+        "macro_recall": 0.875804518181526,
+        "macro_f1": 0.8821133550526312,
+        "weighted_f1": 0.8892922565676433,
+        "batch_inference_seconds": 1.2490408999983629,
+        "milliseconds_per_record": 0.20224107836761057
+      }
+    }
+  },
+  "limitations": [
+    "Training and evaluation data are synthetic.",
+    "Unseen merchants may share contextual patterns.",
+    "Confidence calibration is not yet implemented.",
+    "Reported inference latency is batch throughput."
+  ]
+}

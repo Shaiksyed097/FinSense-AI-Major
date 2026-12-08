@@ -1,0 +1,30 @@
+{
+  "model_name": "linear_svm",
+  "artifact": "linear_svm.joblib",
+  "model_version": "2.0.0",
+  "nlp_version": "2.0.0",
+  "category_names": [
+    "Food & Dining",
+    "Travel & Transport",
+    "EMI & Loans",
+    "Investment",
+    "Shopping",
+    "Groceries",
+    "Healthcare",
+    "Education",
+    "Entertainment",
+    "Utilities",
+    "Rent & Housing",
+    "Salary & Income",
+    "Insurance",
+    "Subscriptions",
+    "Fuel",
+    "Personal Care",
+    "Transfers",
+    "Cash Withdrawal",
+    "Refunds",
+    "Bank Charges"
+  ],
+  "model_input": "normalized_transaction_text",
+  "selection_metric": "validation_macro_f1"
+}

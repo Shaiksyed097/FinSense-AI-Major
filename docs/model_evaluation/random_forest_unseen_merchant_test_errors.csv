@@ -1,0 +1,779 @@
+transaction_id,model_text,category,category_id,predicted_category_id,predicted_category
+TXN000000015,card dr velmora park online fruit purchase,Groceries,5,4,Shopping
+TXN000000019,dr via upi for almora corner,Food & Dining,0,15,Personal Care
+TXN000000082,card dr nexlora bay services,Insurance,12,15,Personal Care
+TXN000000112,card galvessa bridge online,Fuel,14,15,Personal Care
+TXN000000120,card dr towards pg room dues cirevia bay,Rent & Housing,10,15,Personal Care
+TXN000000129,upi delvora bay cr,Rent & Housing,10,18,Refunds
+TXN000000247,upi dr almora horizon services payment for fash,Shopping,4,17,Cash Withdrawal
+TXN000000258,dr via card for cab payment calvora heights,Travel & Transport,1,15,Personal Care
+TXN000000385,dr via card for elvanta grove online,Education,7,15,Personal Care
+TXN000000400,card avirex horizon dr,Subscriptions,13,15,Personal Care
+TXN000000554,upi payment for song streaming charges galvessa plaza services dr,Subscriptions,13,15,Personal Care
+TXN000000844,upi dr device payment orevanta gate online,Shopping,4,15,Personal Care
+TXN000000882,upi towards burger combo almora corner dr,Food & Dining,0,15,Personal Care
+TXN000000917,upi aevnoracrestpremium dr,Subscriptions,13,12,Insurance
+TXN000000939,upi dr avenora park,Travel & Transport,1,15,Personal Care
+TXN000001173,upi towards household consumables trivora plaza dr,Groceries,5,15,Personal Care
+TXN000001300,card paying guest fee demo urban stay pg dr,Rent & Housing,10,1,Travel & Transport
+TXN000001404,card dr zenliva park services,Utilities,9,15,Personal Care
+TXN000001576,upi miravexnestwellness prescribed mdeicines dr,Healthcare,6,15,Personal Care
+TXN000001670,upi calvora heights online dr,Travel & Transport,1,15,Personal Care
+TXN000001676,dr via card for brivantasquarekitchen,Food & Dining,0,15,Personal Care
+TXN000001789,dr via upi for galvessa plaza services,Subscriptions,13,15,Personal Care
+TXN000001824,dr via card for elvanta horizon online,Travel & Transport,1,15,Personal Care
+TXN000002365,card towards gym fee brivanta point services dr,Personal Care,15,1,Travel & Transport
+TXN000002609,elvanta bay online upi dr,Entertainment,8,6,Healthcare
+TXN000002661,towards provident scheme contribution trevona bridge online,Investment,3,10,Rent & Housing
+TXN000002698,upi calvora heights online pyament for cab payment dr,Travel & Transport,1,15,Personal Care
+TXN000003006,card cirevia bay services paying guest fee,Rent & Housing,10,7,Education
+TXN000003011,cr via neft for trivora heights online,Rent & Housing,10,11,Salary & Income
+TXN000003019,upi arvessa grove services dr,Investment,3,15,Personal Care
+TXN000003053,card dr calvora heights payment for taxi ride,Travel & Transport,1,15,Personal Care
+TXN000003082,card almora horizon,Shopping,4,15,Personal Care
+TXN000003096,dr via upi for livessa field services study guide purchase,Education,7,4,Shopping
+TXN000003103,card elvanta horizon online,Travel & Transport,1,15,Personal Care
+TXN000003178,card towards household consumables trivora plaza online dr,Groceries,5,15,Personal Care
+TXN000003232,dr via card for kelvora point,Insurance,12,1,Travel & Transport
+TXN000003247,card ride payment avenora park dr,Travel & Transport,1,15,Personal Care
+TXN000003318,towards lpg payment irevanta bay upi dr,Utilities,9,15,Personal Care
+TXN000003448,card velmora park services fruit purchase dr,Groceries,5,4,Shopping
+TXN000003567,upi dr livessabaydigital song streaming charges,Subscriptions,13,8,Entertainment
+TXN000003643,upi dr calvora heights,Travel & Transport,1,15,Personal Care
+TXN000003665,upi joventra plaza dr,Healthcare,6,15,Personal Care
+TXN000003718,card dr brivanta square online,Food & Dining,0,15,Personal Care
+TXN000003726,upi dr zenvora point medai,Entertainment,8,5,Groceries
+TXN000003840,demo urban stay pg paying guest accommodatino upi dr,Rent & Housing,10,1,Travel & Transport
+TXN000003854,card payment for airport cab avenora park services dr,Travel & Transport,1,15,Personal Care
+TXN000004085,upi online doctor joventraplazaclinic dr,Healthcare,6,15,Personal Care
+TXN000004210,chq nexlora gate dr,Cash Withdrawal,17,15,Personal Care
+TXN000004286,airport cab calvora heights mobility card dr,Travel & Transport,1,15,Personal Care
+TXN000004315,dr via upi for calvora heights payment for taxi ride,Travel & Transport,1,15,Personal Care
+TXN000004316,dr via upi for alomra corner services takeaway,Food & Dining,0,15,Personal Care
+TXN000004398,card miravex nest services dr,Healthcare,6,15,Personal Care
+TXN000004435,card dr livessa bay digital,Subscriptions,13,8,Entertainment
+TXN000004527,upi dr calvora heights services towards airport cab bank,Travel & Transport,1,4,Shopping
+TXN000004622,upi virella central online dr,Healthcare,6,15,Personal Care
+TXN000004790,upi dr cirevia bay services,Rent & Housing,10,15,Personal Care
+TXN000004948,card towards song streaming charges avenora crest dr,Subscriptions,13,7,Education
+TXN000005076,upi avirex horizon services dr,Subscriptions,13,15,Personal Care
+TXN000005120,upi dr taxi ride calvora heights,Travel & Transport,1,15,Personal Care
+TXN000005276,upi elvantabayevents dr,Entertainment,8,15,Personal Care
+TXN000005311,upi demo urban stay pg paying guest fee dr,Rent & Housing,10,1,Travel & Transport
+TXN000005411,net banking dr solvanta bridge services,Education,7,3,Investment
+TXN000005459,upi dr elvantahorizonmobility,Travel & Transport,1,15,Personal Care
+TXN000005724,card almora corner burger combo dr,Food & Dining,0,15,Personal Care
+TXN000005740,upi dr arvessa grove,Investment,3,15,Personal Care
+TXN000005859,upi pg room dues demo urban stay pg dr,Rent & Housing,10,1,Travel & Transport
+TXN000005993,upi solvanta brdige online dr,Education,7,15,Personal Care
+TXN000006054,upi elvanta valley dr,Groceries,5,15,Personal Care
+TXN000006118,bank upi dr joventra corner,Food & Dining,0,4,Shopping
+TXN000006255,card noventra circle online dr,Groceries,5,15,Personal Care
+TXN000006393,upi lumetra gate servcies,Fuel,14,15,Personal Care
+TXN000006472,card dr joventra corner,Food & Dining,0,15,Personal Care
+TXN000006526,upi song streaming charges avenoracrestpremium dr,Subscriptions,13,12,Insurance
+TXN000006528,card dr galvessa bridge,Fuel,14,15,Personal Care
+TXN000006539,upi irevanta bay online dr,Utilities,9,6,Healthcare
+TXN000006566,dr via card for zenliva park conenct,Utilities,9,15,Personal Care
+TXN000006611,upi dr paying guest fee demo urban stay pg,Rent & Housing,10,1,Travel & Transport
+TXN000006695,card dr avirexhroizononline,Subscriptions,13,15,Personal Care
+TXN000006709,dr via card for almora corner online,Food & Dining,0,15,Personal Care
+TXN000006911,upi payment for doctor visit fee virella central dr,Healthcare,6,7,Education
+TXN000006940,card almora corner burger combo dr,Food & Dining,0,15,Personal Care
+TXN000006948,miravex nest wellness chemist checkout card dr,Healthcare,6,15,Personal Care
+TXN000007033,upi calvora heights mobility airport cab dr,Travel & Transport,1,15,Personal Care
+TXN000007058,upi miravxe nest wellness dr,Healthcare,6,15,Personal Care
+TXN000007141,upi dr payment for sports event elvanta bay online,Entertainment,8,6,Healthcare
+TXN000007206,card dr avenora park online towards ride payment,Travel & Transport,1,15,Personal Care
+TXN000007298,upi almora central services towards music festival dr,Entertainment,8,15,Personal Care
+TXN000007302,card dr noventra heights,Healthcare,6,15,Personal Care
+TXN000007313,upi dr payment for paying guest accommodation demo urban stay pg,Rent & Housing,10,1,Travel & Transport
+TXN000007317,upi dr zenvora point services,Entertainment,8,1,Travel & Transport
+TXN000007394,card dr payment for online doctor joventra plaza,Healthcare,6,15,Personal Care
+TXN000007434,almora central upi dr,Entertainment,8,15,Personal Care
+TXN000007483,upi dr payment for prepaid topup merovia bay online,Utilities,9,6,Healthcare
+TXN000007530,upi joventra corner online dr,Food & Dining,0,15,Personal Care
+TXN000007657,kelvora point services upi dr,Insurance,12,1,Travel & Transport
+TXN000007721,upi virella peak services dr,Insurance,12,15,Personal Care
+TXN000007729,upi dr brivanta square services,Food & Dining,0,15,Personal Care
+TXN000007783,card dr mdeical store purchase miravex nest wel,Healthcare,6,4,Shopping
+TXN000008075,upi household lpg bill irevanta bay dr,Utilities,9,6,Healthcare
+TXN000008190,upi demo urban stay pg pg room dues dr,Rent & Housing,10,1,Travel & Transport
+TXN000008282,dr via upi for demo urban stay pg paying guest fee,Rent & Housing,10,1,Travel & Transport
+TXN000008297,upi dr solvanta crest online,Shopping,4,0,Food & Dining
+TXN000008366,upi irevanta nest dr,Utilities,9,15,Personal Care
+TXN000008404,card avenora park online payment for taxi ride dr,Travel & Transport,1,15,Personal Care
+TXN000008417,towards paying guest accommodation demo urban stay pg card dr,Rent & Housing,10,1,Travel & Transport
+TXN000008451,cheque dr nexloragateatmservi,Cash Withdrawal,17,15,Personal Care
+TXN000008677,upi almora corner online dr,Food & Dining,0,15,Personal Care
+TXN000008725,dr via card for brivanta square services,Food & Dining,0,15,Personal Care
+TXN000008774,card dr almroa horizon,Shopping,4,15,Personal Care
+TXN000008794,upi dr music fetsival almora central,Entertainment,8,15,Personal Care
+TXN000008957,home cleaning products trivora plaza services upi dr,Groceries,5,15,Personal Care
+TXN000008983,card dr towards taxi ride avenora park,Travel & Transport,1,15,Personal Care
+TXN000009001,dr via upi for payment for lpg payment irevanta bay,Utilities,9,15,Personal Care
+TXN000009029,upi dr airport cab calvora heights,Travel & Transport,1,15,Personal Care
+TXN000009182,dr via card for towards ride payment avenora park online,Travel & Transport,1,15,Personal Care
+TXN000009201,imps p a trivora heights services cr,Rent & Housing,10,16,Transfers
+TXN000009218,dr via card for almora corner services towards takaeway,Food & Dining,0,15,Personal Care
+TXN000009224,upi orevanta gate services dr,Shopping,4,15,Personal Care
+TXN000009243,dr via upi for joventra corner services,Food & Dining,0,15,Personal Care
+TXN000009256,avenora hub services upi dr,Transfers,16,15,Personal Care
+TXN000009319,upi payment for pg room dues demo urbna stay pg dr,Rent & Housing,10,15,Personal Care
+TXN000009376,upi dr elvanta bay online match ticket,Entertainment,8,1,Travel & Transport
+TXN000009399,card towards monthly pg charges demo urban stay pg dr,Rent & Housing,10,9,Utilities
+TXN000009479,dr via card for brivanta square services,Food & Dining,0,15,Personal Care
+TXN000009652,upi towards home cleaning products trivora plaza online dr,Groceries,5,15,Personal Care
+TXN000009820,neft cr trivora heights,Rent & Housing,10,11,Salary & Income
+TXN000009885,zenvorapointmedia card dr,Entertainment,8,6,Healthcare
+TXN000009898,upi zenvora park online dr,Entertainment,8,15,Personal Care
+TXN000010011,card dr miravex nest wellness chemist checkout,Healthcare,6,15,Personal Care
+TXN000010034,card avenora park services airport cab,Travel & Transport,1,15,Personal Care
+TXN000010076,upi dr livessa bay onlien,Subscriptions,13,15,Personal Care
+TXN000010171,imps cr avirex valley online,Investment,3,10,Rent & Housing
+TXN000010209,irevanta bay card dr,Utilities,9,15,Personal Care
+TXN000010266,upi dr orevanta gate device paymetn,Shopping,4,15,Personal Care
+TXN000010293,upi song streaming charges galvessa plaza services dr,Subscriptions,13,15,Personal Care
+TXN000010322,avenora crest song streaming charges upi dr,Subscriptions,13,4,Shopping
+TXN000010376,card velmora park services fruit purchase dr,Groceries,5,4,Shopping
+TXN000010393,card dr irevanta bay services household lpg bill,Utilities,9,6,Healthcare
+TXN000010432,upi dr joventra plaza clinic,Healthcare,6,15,Personal Care
+TXN000010460,dr via upi for noventra heights online towards pahtology examination,Healthcare,6,7,Education
+TXN000010702,neft dr almora circle services,Investment,3,16,Transfers
+TXN000010801,upi dr joventra corner,Food & Dining,0,15,Personal Care
+TXN000010825,bank internal dr payment for ppf installment elvanta park services,Investment,3,2,EMI & Loans
+TXN000011101,upi dr elvantahorizonmobility,Travel & Transport,1,15,Personal Care
+TXN000011280,payment for cab payment calvora heights mobility card dr,Travel & Transport,1,15,Personal Care
+TXN000011376,dr via upi for almroa horizon online,Shopping,4,15,Personal Care
+TXN000011393,upi dr elvanta grove online,Education,7,15,Personal Care
+TXN000011428,upi dr calvora heights mobility payment for cab payment,Travel & Transport,1,15,Personal Care
+TXN000011621,card airport cab avenora park online dr,Travel & Transport,1,15,Personal Care
+TXN000011673,neft avenora point sevrices dr,Transfers,16,3,Investment
+TXN000012101,card virella central services docotr visit fee dr,Healthcare,6,7,Education
+TXN000012141,galvessa bridge services card dr,Fuel,14,15,Personal Care
+TXN000012213,dr via card for trivora plaza online,Groceries,5,15,Personal Care
+TXN000012239,delvora bay upi cr,Rent & Housing,10,18,Refunds
+TXN000012345,miravexnestwellness upi dr,Healthcare,6,15,Personal Care
+TXN000012348,trivora plaza online towards household products card dr,Groceries,5,15,Personal Care
+TXN000012590,card dr brivantasquarekitchen,Food & Dining,0,15,Personal Care
+TXN000012728,card dr galvessa plaza online,Subscriptions,13,15,Personal Care
+TXN000012800,upi dr cirevia bay online monthly pg charges,Rent & Housing,10,15,Personal Care
+TXN000012828,upi cab payment calvora heights services dr,Travel & Transport,1,15,Personal Care
+TXN000012848,card dr calvoraheightsmobility taxi ride,Travel & Transport,1,15,Personal Care
+TXN000012850,card dr almora central,Entertainment,8,15,Personal Care
+TXN000012855,demo urban stay pg monthly pg charges upi dr,Rent & Housing,10,1,Travel & Transport
+TXN000013030,dr via upi for calvora heights online taxi ride,Travel & Transport,1,15,Personal Care
+TXN000013111,card towards web stoer order solvanta crest dr,Shopping,4,0,Food & Dining
+TXN000013183,solvanta crest card dr,Shopping,4,10,Rent & Housing
+TXN000013234,dr via card for kelvorapointprotection,Insurance,12,9,Utilities
+TXN000013471,upi dr solvanta bridge online,Education,7,15,Personal Care
+TXN000013501,card almora central dr,Entertainment,8,15,Personal Care
+TXN000013650,upi dr virella central payment for online doctor,Healthcare,6,15,Personal Care
+TXN000013665,upi irevanta bay online dr,Utilities,9,6,Healthcare
+TXN000013752,delvora bay services imps cr,Rent & Housing,10,16,Transfers
+TXN000013812,bank internal ovrella park dr,EMI & Loans,2,19,Bank Charges
+TXN000013815,feorviasquarecommerce bank internal cr,Refunds,18,11,Salary & Income
+TXN000013898,upi brivatna point services dr,Personal Care,15,1,Travel & Transport
+TXN000013944,upi dr peer money movement avenora hub services,Transfers,16,15,Personal Care
+TXN000013954,upi household consumables trivora plaza dr,Groceries,5,15,Personal Care
+TXN000013983,upi elvanta bay dr,Entertainment,8,15,Personal Care
+TXN000014089,card elvanta horizon mobility passenger airafre,Travel & Transport,1,15,Personal Care
+TXN000014146,card dr cab payment calvoraheightsmobility,Travel & Transport,1,15,Personal Care
+TXN000014281,card brivanta square services dr,Food & Dining,0,15,Personal Care
+TXN000014355,noventra circle services upi dr,Groceries,5,15,Personal Care
+TXN000014488,upi dr payment for money sent home avenora point services,Transfers,16,1,Travel & Transport
+TXN000014607,upi galvessa brigde online dr,Fuel,14,15,Personal Care
+TXN000014689,card dr song streaming charges avenora crest premium,Subscriptions,13,12,Insurance
+TXN000014790,card payment for household products trivora plaza online dr,Groceries,5,15,Personal Care
+TXN000014795,card kelvora hub dr,Fuel,14,15,Personal Care
+TXN000014805,upi dr zenvora point online,Entertainment,8,1,Travel & Transport
+TXN000014881,upi avenora crest premium dr,Subscriptions,13,12,Insurance
+TXN000014919,card dr burger combo almora corner services,Food & Dining,0,15,Personal Care
+TXN000014938,etf allocation arvessa grove online upi dr,Investment,3,7,Education
+TXN000014983,card dr taxi ride avenora park,Travel & Transport,1,15,Personal Care
+TXN000015017,card miravexnestwellness,Healthcare,6,15,Personal Care
+TXN000015061,card dr towards airport cab calvora heights online,Travel & Transport,1,15,Personal Care
+TXN000015127,internal transfer avirex central dr,EMI & Loans,2,19,Bank Charges
+TXN000015163,joventra corner online card dr,Food & Dining,0,15,Personal Care
+TXN000015192,card dr livessabaydigital,Subscriptions,13,15,Personal Care
+TXN000015326,upi payment for song streaming charges livessa bay services dr,Subscriptions,13,6,Healthcare
+TXN000015632,neft almora circle services dr,Investment,3,16,Transfers
+TXN000015663,card household products trivora plaza dr,Groceries,5,15,Personal Care
+TXN000015682,card dr brivanta point services,Personal Care,15,1,Travel & Transport
+TXN000015690,upi dr livessa bay se,Subscriptions,13,15,Personal Care
+TXN000015891,cirevia bay services card dr,Rent & Housing,10,15,Personal Care
+TXN000016131,dr via card for payment for device payment orevanta gate,Shopping,4,15,Personal Care
+TXN000016225,upi dr zenliva park online,Utilities,9,15,Personal Care
+TXN000016503,upi dr joventra plaza payment for doctor visit fee,Healthcare,6,7,Education
+TXN000016574,cirevia bay services upi dr,Rent & Housing,10,15,Personal Care
+TXN000016606,dr via card for kelvora hub services,Fuel,14,15,Personal Care
+TXN000016648,card noventra circle online,Groceries,5,15,Personal Care
+TXN000016658,calvora heights mobility cab payment upi dr,Travel & Transport,1,15,Personal Care
+TXN000016805,card payment for device payment orevanta gate dr,Shopping,4,15,Personal Care
+TXN000016847,card towards burger combo almora corner services dr,Food & Dining,0,15,Personal Care
+TXN000016893,card calvora heights services taxi ride dr,Travel & Transport,1,15,Personal Care
+TXN000016933,card calvora heights online towards cab payment dr,Travel & Transport,1,15,Personal Care
+TXN000017035,upi orevanta gate services dr bank,Shopping,4,8,Entertainment
+TXN000017084,virella central upi dr,Healthcare,6,15,Personal Care
+TXN000017107,upi payment for money sent avenora hub dr,Transfers,16,15,Personal Care
+TXN000017165,card dr orevanta gate online,Shopping,4,15,Personal Care
+TXN000017306,upi dr joventra corner,Food & Dining,0,15,Personal Care
+TXN000017360,calvora heights online upi dr,Travel & Transport,1,15,Personal Care
+TXN000017441,card dr monthly pg charges demo urban stay pg,Rent & Housing,10,1,Travel & Transport
+TXN000017482,dr via upi for orevanta gate services,Shopping,4,15,Personal Care
+TXN000017497,bank internal cr ferovia square online,Refunds,18,11,Salary & Income
+TXN000017555,upi dr demo urban stay pg,Rent & Housing,10,1,Travel & Transport
+TXN000017666,card dr almora horizon online,Shopping,4,15,Personal Care
+TXN000017718,upi dr avenora hub services towards money sent,Transfers,16,15,Personal Care
+TXN000017827,card payment for sports event elvanta bay dr,Entertainment,8,15,Personal Care
+TXN000017849,card dr lumetra gate services,Fuel,14,1,Travel & Transport
+TXN000017888,bank internal dr orvella park,EMI & Loans,2,19,Bank Charges
+TXN000017908,card noventra circle online towards fruit purchase dr,Groceries,5,4,Shopping
+TXN000018032,upi avirex horizon dr,Subscriptions,13,15,Personal Care
+TXN000018077,demo urban stay pg paying guest accommodation card dr,Rent & Housing,10,1,Travel & Transport
+TXN000018086,card dr almora corner,Food & Dining,0,15,Personal Care
+TXN000018100,card velomra park online dr,Groceries,5,15,Personal Care
+TXN000018275,upi song streaming charges avenora crest premium dr,Subscriptions,13,12,Insurance
+TXN000018286,bank upi monthly pg charges cirevia bay services dr,Rent & Housing,10,19,Bank Charges
+TXN000018541,upi brivanta point services gym fee dr,Personal Care,15,7,Education
+TXN000018619,upi almora circle capital dr,Investment,3,6,Healthcare
+TXN000018637,dr via card for solvanta crest mart,Shopping,4,10,Rent & Housing
+TXN000018775,neft lease proceeds credit delvora bay estates cr,Rent & Housing,10,11,Salary & Income
+TXN000018791,upi zenvorapointmedia dr,Entertainment,8,15,Personal Care
+TXN000018872,card monthly pg charges demo urban stay pg dr,Rent & Housing,10,1,Travel & Transport
+TXN000018943,upi dr irevanta heights,Shopping,4,15,Personal Care
+TXN000018953,card towards online doctor virella central dr,Healthcare,6,15,Personal Care
+TXN000019000,upi nexlora heights services dr bank,Personal Care,15,0,Food & Dining
+TXN000019024,dr via upi for virella central services towards online doctor,Healthcare,6,15,Personal Care
+TXN000019131,upi joventra plaza online payment for online doctor dr,Healthcare,6,15,Personal Care
+TXN000019136,bank internal ppf installment elvanta park online dr,Investment,3,2,EMI & Loans
+TXN000019210,dr via card for irevanta bay services,Utilities,9,15,Personal Care
+TXN000019266,card joventra plaza services dr,Healthcare,6,15,Personal Care
+TXN000019286,upi dr irevanta bay online,Utilities,9,6,Healthcare
+TXN000019313,card avenora park online,Travel & Transport,1,15,Personal Care
+TXN000019323,bank upi dr college fee deposit zenvora plaza services,Education,7,3,Investment
+TXN000019329,kelvora vista online cheque dr,Cash Withdrawal,17,15,Personal Care
+TXN000019422,upi almora horizon services dr,Shopping,4,15,Personal Care
+TXN000019443,card dr velmoar park online,Groceries,5,15,Personal Care
+TXN000019445,upi dr orevanta gate services device payment,Shopping,4,15,Personal Care
+TXN000019511,upi dr cirevia bay services towards paying guest fee,Rent & Housing,10,7,Education
+TXN000019515,card irevanta bay services,Utilities,9,15,Personal Care
+TXN000019534,dr via upi for trivora plaza services,Groceries,5,15,Personal Care
+TXN000019549,upi dr livessa bay digital,Subscriptions,13,8,Entertainment
+TXN000019604,brivanta square kitchen card dr,Food & Dining,0,15,Personal Care
+TXN000019625,card payment for chmeist checkout miravex nest wellness dr,Healthcare,6,15,Personal Care
+TXN000019678,dr via card for avenora park services payment for taxi ride,Travel & Transport,1,15,Personal Care
+TXN000019729,upi dr demo urban stay pg,Rent & Housing,10,1,Travel & Transport
+TXN000019790,dr via card for velmora park services fruit purchase,Groceries,5,4,Shopping
+TXN000019802,bank internal cr delvora point,Refunds,18,11,Salary & Income
+TXN000019853,card kelvora hub dr,Fuel,14,15,Personal Care
+TXN000019938,upi almora corner online dr,Food & Dining,0,15,Personal Care
+TXN000020158,card dr demo urabn stay pg,Rent & Housing,10,15,Personal Care
+TXN000020217,card dr almora corner services,Food & Dining,0,15,Personal Care
+TXN000020271,imps cr trivora heights,Rent & Housing,10,16,Transfers
+TXN000020341,upi dr payment for cab payment calvora heights services,Travel & Transport,1,15,Personal Care
+TXN000020388,dr via neft for money sent home avenora point online,Transfers,16,3,Investment
+TXN000020417,dr via upi for joventra corner,Food & Dining,0,15,Personal Care
+TXN000020505,dr via card for payment for chemist checkout miravexnestwellness,Healthcare,6,15,Personal Care
+TXN000020621,upi virella central online dr,Healthcare,6,15,Personal Care
+TXN000020641,card dr merovia bay,Utilities,9,6,Healthcare
+TXN000020703,card dr zenvora park,Entertainment,8,15,Personal Care
+TXN000020742,imps cr delvora bay,Rent & Housing,10,16,Transfers
+TXN000020745,upi dr payment for song streaming charges livessabaydigital,Subscriptions,13,15,Personal Care
+TXN000020820,upi dr almora circle online,Investment,3,15,Personal Care
+TXN000020890,bank card irevanta heights services dr,Shopping,4,6,Healthcare
+TXN000021003,payment for textbook order livessa field online upi dr,Education,7,15,Personal Care
+TXN000021091,card payment for online doctor joventra plaza online,Healthcare,6,15,Personal Care
+TXN000021220,upi almora circle capital equity order dr,Investment,3,0,Food & Dining
+TXN000021303,neft trivora heights cr,Rent & Housing,10,11,Salary & Income
+TXN000021401,dr via upi for arvessa grove asset management towards ecxhange traded units,Investment,3,1,Travel & Transport
+TXN000021495,neft money sent home avenora point dr,Transfers,16,3,Investment
+TXN000021510,upi dr livessa bay payment for song streaming charges,Subscriptions,13,6,Healthcare
+TXN000021552,upi calvora heights towards cab pyament dr bank,Travel & Transport,1,8,Entertainment
+TXN000021681,bank internal trevona bridge dr,Investment,3,19,Bank Charges
+TXN000021721,card trivora plaza online dr,Groceries,5,15,Personal Care
+TXN000021749,upi dr galvessabridgeenergy,Fuel,14,15,Personal Care
+TXN000021765,upi dr elvanta grove online,Education,7,15,Personal Care
+TXN000021818,card household consumables trivora plaza online dr,Groceries,5,15,Personal Care
+TXN000021838,upi dr payment for household consumables trivora plaza services,Groceries,5,15,Personal Care
+TXN000021851,dr via card for cirevia bay services,Rent & Housing,10,15,Personal Care
+TXN000021870,card joventra corner dr,Food & Dining,0,15,Personal Care
+TXN000021934,card dr household products trivora plaza services,Groceries,5,15,Personal Care
+TXN000022124,dr via upi for merovia bay,Utilities,9,6,Healthcare
+TXN000022272,card irevanta heights services dr,Shopping,4,15,Personal Care
+TXN000022278,neft cr delvora bay services,Rent & Housing,10,11,Salary & Income
+TXN000022291,upi dr galvessabridgeenergy,Fuel,14,15,Personal Care
+TXN000022623,card avenoracrestpremium dr,Subscriptions,13,12,Insurance
+TXN000022687,card dr solvanta crest online,Shopping,4,10,Rent & Housing
+TXN000022763,card dr velmora park services,Groceries,5,15,Personal Care
+TXN000022974,card dr miravexnestwellness payment for chemist checkout,Healthcare,6,15,Personal Care
+TXN000023013,upi velmora park dr,Groceries,5,15,Personal Care
+TXN000023091,card dr miravexnestwellness,Healthcare,6,15,Personal Care
+TXN000023194,towards prepaid topup mervoia bay card dr,Utilities,9,6,Healthcare
+TXN000023248,upi household products trivora plaza dr,Groceries,5,15,Personal Care
+TXN000023381,card dr payment for fahsion order almora horizon,Shopping,4,0,Food & Dining
+TXN000023436,cheque nexlora gate online dr,Cash Withdrawal,17,15,Personal Care
+TXN000023447,upi payment for etf allocation arvessa grove online dr,Investment,3,7,Education
+TXN000023556,avenora hub services money sent upi dr,Transfers,16,15,Personal Care
+TXN000023565,upi orevanta gate online dr,Shopping,4,15,Personal Care
+TXN000023569,card joventra corner online,Food & Dining,0,15,Personal Care
+TXN000023603,card dr almora horizon online bank,Shopping,4,8,Entertainment
+TXN000023702,card lumetra gate services,Fuel,14,15,Personal Care
+TXN000023753,card dr noventra heights online towards blood,Healthcare,6,15,Personal Care
+TXN000023798,upi trivora plaza payment for household consumables dr,Groceries,5,15,Personal Care
+TXN000023944,card dr noventra heights services,Healthcare,6,15,Personal Care
+TXN000023954,card dr paying guest fee demo urban stay pg,Rent & Housing,10,1,Travel & Transport
+TXN000024088,upi orevanta gate online dr,Shopping,4,15,Personal Care
+TXN000024107,neft trivora heights online cr,Rent & Housing,10,11,Salary & Income
+TXN000024124,card irevanta bay household lpg bill dr,Utilities,9,6,Healthcare
+TXN000024237,card dr noventracirclegrcoers,Groceries,5,15,Personal Care
+TXN000024261,upi dr payment for song streaming charges avenora crest services,Subscriptions,13,7,Education
+TXN000024283,card dr lumetra gate services,Fuel,14,1,Travel & Transport
+TXN000024563,bank internal dr feroviacornercreditservices,Bank Charges,19,2,EMI & Loans
+TXN000024568,upi dr irevanta bay online,Utilities,9,6,Healthcare
+TXN000024631,imps delvora bay services cr,Rent & Housing,10,16,Transfers
+TXN000024732,card almora corner services,Food & Dining,0,15,Personal Care
+TXN000024779,upi paying guest fee demo urban stay pg dr,Rent & Housing,10,1,Travel & Transport
+TXN000024888,upi dr towards peer money movement avenora hub services,Transfers,16,15,Personal Care
+TXN000024892,upi dr joventra corner services towards beve,Food & Dining,0,15,Personal Care
+TXN000024919,card dr brivanta square,Food & Dining,0,15,Personal Care
+TXN000025004,card velmora park services,Groceries,5,15,Personal Care
+TXN000025115,card irevanta bay online dr,Utilities,9,15,Personal Care
+TXN000025201,upi delvora bay online,Rent & Housing,10,15,Personal Care
+TXN000025259,solvanta bridge services card dr,Education,7,15,Personal Care
+TXN000025317,card towards room payment demo urban stay pg,Rent & Housing,10,1,Travel & Transport
+TXN000025339,dr via upi for towards pg room dues demo urban stay pg,Rent & Housing,10,1,Travel & Transport
+TXN000025401,card dr calvora heights,Travel & Transport,1,15,Personal Care
+TXN000025738,upi dr solvanta horizon online,Travel & Transport,1,15,Personal Care
+TXN000025841,upi towards cab payment calvora heights services dr,Travel & Transport,1,15,Personal Care
+TXN000025906,upi irevanta bay online dr,Utilities,9,6,Healthcare
+TXN000026019,upi etf purchase arvessa grove asset management dr,Investment,3,4,Shopping
+TXN000026029,card dr zenliva park online,Utilities,9,15,Personal Care
+TXN000026053,card dr almora central services,Entertainment,8,15,Personal Care
+TXN000026054,card avenora hieghts online dr,Insurance,12,15,Personal Care
+TXN000026282,bank internal dr trevona bridge,Investment,3,19,Bank Charges
+TXN000026436,card dr elvanta valley services,Groceries,5,15,Personal Care
+TXN000026478,upi trivora plaza payment for household consumables dr,Groceries,5,15,Personal Care
+TXN000026524,card dr demo urban stay pg towards pg room dues,Rent & Housing,10,1,Travel & Transport
+TXN000026558,card zenvora park dr,Entertainment,8,15,Personal Care
+TXN000026606,card almoracornerofods dr,Food & Dining,0,15,Personal Care
+TXN000026720,card dr almora central music festival,Entertainment,8,15,Personal Care
+TXN000026785,card miravexnestwellness dr,Healthcare,6,15,Personal Care
+TXN000026824,upi dr irevanta bay lpg payment transactoin,Utilities,9,1,Travel & Transport
+TXN000026851,dr via neft for avenora point online,Transfers,16,3,Investment
+TXN000026859,card dr noventra heights blood test,Healthcare,6,15,Personal Care
+TXN000026949,dr via upi for irevanta nest,Utilities,9,15,Personal Care
+TXN000026971,card dr calvora heights online taxi ride,Travel & Transport,1,15,Personal Care
+TXN000026981,bank card avenora vista services towards shaving service dr,Personal Care,15,1,Travel & Transport
+TXN000027001,card dr towards song streaming charges avenora crest,Subscriptions,13,7,Education
+TXN000027127,card evlanta valley dr,Groceries,5,15,Personal Care
+TXN000027168,neft cr avirex valley online,Investment,3,11,Salary & Income
+TXN000027226,card dr merovia bay prepaid topup,Utilities,9,6,Healthcare
+TXN000027281,card trivora plaza online dr,Groceries,5,15,Personal Care
+TXN000027351,card dr orevanta gate,Shopping,4,15,Personal Care
+TXN000027372,upi avenora crest services song streaming charges dr,Subscriptions,13,1,Travel & Transport
+TXN000027394,card dr almora corner burger combo,Food & Dining,0,15,Personal Care
+TXN000027416,upi dr doctro visit fee joventraplazaclinic,Healthcare,6,7,Education
+TXN000027439,card dr irevanta bay payment for household lpg bill,Utilities,9,6,Healthcare
+TXN000027527,upi joventra corner online dr,Food & Dining,0,15,Personal Care
+TXN000027530,upi brivantasquarekitchen dr,Food & Dining,0,15,Personal Care
+TXN000027592,card almora horizon dr,Shopping,4,15,Personal Care
+TXN000027646,card dr nexlorabayriskservices,Insurance,12,15,Personal Care
+TXN000027695,card dr irevanta bay online towards household lpg bill,Utilities,9,6,Healthcare
+TXN000027723,upi payment for paying guest fee cirevia bay services dr,Rent & Housing,10,7,Education
+TXN000027739,card lpg payment irevanta bay dr,Utilities,9,15,Personal Care
+TXN000027800,upi noventra circle onlnie dr,Groceries,5,15,Personal Care
+TXN000027815,avirexhorizononline card dr,Subscriptions,13,15,Personal Care
+TXN000027899,upi avenora hub services payment for peer money movement dr,Transfers,16,15,Personal Care
+TXN000027920,dr via card for avenora park payment for airport cab,Travel & Transport,1,15,Personal Care
+TXN000027941,dr via upi for joventra corner online,Food & Dining,0,15,Personal Care
+TXN000027951,card dr solvanta horizon online,Travel & Transport,1,15,Personal Care
+TXN000028007,livessa bay onilne towards song streaming charges upi dr,Subscriptions,13,15,Personal Care
+TXN000028080,towards doctor visit fee virella central online upi dr,Healthcare,6,7,Education
+TXN000028108,dr via upi for cirveia bay online,Rent & Housing,10,15,Personal Care
+TXN000028177,upi dr monthly pg charges demo urban stay pg,Rent & Housing,10,1,Travel & Transport
+TXN000028255,upi dr cab payment calvoraheightsmobility,Travel & Transport,1,15,Personal Care
+TXN000028338,upi dr payment for device payment orevanta gate online,Shopping,4,15,Personal Care
+TXN000028409,trivora plaza upi dr,Groceries,5,15,Personal Care
+TXN000028475,card elvanta grove dr,Education,7,15,Personal Care
+TXN000028481,card dr almora horizon online,Shopping,4,15,Personal Care
+TXN000028713,dr via upi for livessa bay online song streaming charges,Subscriptions,13,6,Healthcare
+TXN000028763,card dr brivanta square kitchen,Food & Dining,0,15,Personal Care
+TXN000028795,upi kelvora point dr,Insurance,12,1,Travel & Transport
+TXN000028813,net banking dr arvessa grove online,Investment,3,7,Education
+TXN000028816,upi noventra heights online blood test dr,Healthcare,6,0,Food & Dining
+TXN000028834,upi irevanta bay services lpg payment dr,Utilities,9,15,Personal Care
+TXN000028951,upi dr solvanta crest mart towards shopping payment,Shopping,4,10,Rent & Housing
+TXN000029050,neft almora circle dr,Investment,3,16,Transfers
+TXN000029289,dr via upi for joventra corner services,Food & Dining,0,15,Personal Care
+TXN000029300,upi dr miravex nest wellness chemist checkout,Healthcare,6,15,Personal Care
+TXN000029382,upi dr miravex nest online,Healthcare,6,15,Personal Care
+TXN000029438,upi almora horizon dr,Shopping,4,15,Personal Care
+TXN000029539,bank internal irevanta central services cr,Refunds,18,11,Salary & Income
+TXN000029546,upi elvanta grove dr,Education,7,15,Personal Care
+TXN000029700,dr via card for cirevia bay online paying guest fee,Rent & Housing,10,7,Education
+TXN000029724,upi velmora park services dr,Groceries,5,15,Personal Care
+TXN000029847,card brivanta square online dr,Food & Dining,0,15,Personal Care
+TXN000029882,card elvanta bay services dr,Entertainment,8,15,Personal Care
+TXN000029893,imps delvora bay cr,Rent & Housing,10,16,Transfers
+TXN000029931,card irevanta heights bank,Shopping,4,1,Travel & Transport
+TXN000030039,upi dr towards money sent home avenora point online,Transfers,16,1,Travel & Transport
+TXN000030058,card dr avenora crest,Subscriptions,13,7,Education
+TXN000030181,card dr avenora heights services health protetcion dues,Insurance,12,6,Healthcare
+TXN000030234,bank internal avirex central serivces dr,EMI & Loans,2,19,Bank Charges
+TXN000030461,card brivanta point services dr,Personal Care,15,1,Travel & Transport
+TXN000030680,orvella park lending bank internal dr,EMI & Loans,2,19,Bank Charges
+TXN000030899,card dr almora corner services,Food & Dining,0,15,Personal Care
+TXN000030931,upi dr irevanta bay online household lpg bill,Utilities,9,6,Healthcare
+TXN000031002,upi velmora park towards fruit purchase dr,Groceries,5,4,Shopping
+TXN000031072,upi virella central dr,Healthcare,6,15,Personal Care
+TXN000031084,dr via upi for towards pg room dues demo urban stay pg,Rent & Housing,10,1,Travel & Transport
+TXN000031094,upi arvessagroveassetmanagement dr,Investment,3,15,Personal Care
+TXN000031169,card livessa field online textbook order dr,Education,7,15,Personal Care
+TXN000031177,neft cr avirex valley online,Investment,3,11,Salary & Income
+TXN000031238,card dr solvanta crest services,Shopping,4,10,Rent & Housing
+TXN000031249,upi irevanta nest dr,Utilities,9,15,Personal Care
+TXN000031366,imps cr delvora bay online,Rent & Housing,10,16,Transfers
+TXN000031375,payment for cab payment calvora heights online card dr,Travel & Transport,1,15,Personal Care
+TXN000031441,upi elvanta bay services dr,Entertainment,8,15,Personal Care
+TXN000031626,upi dr galvessabridgeenergy,Fuel,14,15,Personal Care
+TXN000031710,card solvanta bridge services dr,Education,7,15,Personal Care
+TXN000031741,upi virella central doctor visit fee dr,Healthcare,6,7,Education
+TXN000031892,pg room dues demo urban stay pg upi dr,Rent & Housing,10,1,Travel & Transport
+TXN000032018,card dr elvanta horizon mobility,Travel & Transport,1,15,Personal Care
+TXN000032035,upi dr livessa bay services song streaming charges,Subscriptions,13,6,Healthcare
+TXN000032065,upi joventra plaza doctor visit fee dr,Healthcare,6,7,Education
+TXN000032070,upi dr elvanat valley online,Groceries,5,15,Personal Care
+TXN000032292,upi dr online doctor virella central online,Healthcare,6,15,Personal Care
+TXN000032406,card brivanta square kitchen dr,Food & Dining,0,15,Personal Care
+TXN000032520,rtgs demo external acconut payment for beneficiary payment dr,Transfers,16,19,Bank Charges
+TXN000032660,card dr towards chemist checkout miravex nest wellness,Healthcare,6,15,Personal Care
+TXN000032730,upi zenvroa park dr,Entertainment,8,15,Personal Care
+TXN000032954,upi burger combo almora corner services dr,Food & Dining,0,15,Personal Care
+TXN000032961,upi money sent avenora hub online dr,Transfers,16,15,Personal Care
+TXN000033000,upi avenoracrestpremium dr,Subscriptions,13,12,Insurance
+TXN000033007,dr via card for payment for taxi ride avenora park services,Travel & Transport,1,15,Personal Care
+TXN000033070,upi dr velmoar park online towards fruit purchase,Groceries,5,4,Shopping
+TXN000033184,card towards power charges zenliva park online,Utilities,9,15,Personal Care
+TXN000033299,upi etf allocation arvessagroveassetmanagement dr,Investment,3,7,Education
+TXN000033387,upi joventra corner dr,Food & Dining,0,15,Personal Care
+TXN000033632,card calvora heights mobility towards cab payment dr,Travel & Transport,1,15,Personal Care
+TXN000033931,upi song streaming charges avenora crest dr,Subscriptions,13,4,Shopping
+TXN000034002,card towards pg room dues demo urban stay pg dr,Rent & Housing,10,1,Travel & Transport
+TXN000034129,cheque dr kelvora vista online no,Cash Withdrawal,17,15,Personal Care
+TXN000034153,card velmora park online dr,Groceries,5,15,Personal Care
+TXN000034199,bank internal dr orevanta square,EMI & Loans,2,19,Bank Charges
+TXN000034206,upi payment for room payment demo urabn stay,Rent & Housing,10,15,Personal Care
+TXN000034500,upi trivora plaza dr,Groceries,5,15,Personal Care
+TXN000034592,cr via bank internal for irevantacentralpayments,Refunds,18,11,Salary & Income
+TXN000034688,upi dr zenvora park online,Entertainment,8,15,Personal Care
+TXN000034780,upi dr twoards taxi ride calvora heights,Travel & Transport,1,15,Personal Care
+TXN000034825,bank internet banking dr zenvor,Education,7,3,Investment
+TXN000035045,upi joventra corner online dr,Food & Dining,0,15,Personal Care
+TXN000035076,dr via card for towards room payment demo urban stay pg,Rent & Housing,10,1,Travel & Transport
+TXN000035123,bank upi dr livessa field services,Education,7,4,Shopping
+TXN000035270,bank internal dr trevona bridge asset management payment for ppf installment,Investment,3,2,EMI & Loans
+TXN000035518,dr via upi for almora circle online equity order,Investment,3,0,Food & Dining
+TXN000035666,bank internal solvanta nest on,Salary & Income,11,19,Bank Charges
+TXN000035699,card almora horizon services,Shopping,4,15,Personal Care
+TXN000035802,imps avirex valley services cr,Investment,3,11,Salary & Income
+TXN000035899,dr via upi for brivanta square online,Food & Dining,0,15,Personal Care
+TXN000035916,upi dr solvanta crest services,Shopping,4,0,Food & Dining
+TXN000036026,upi dr almora corner online,Food & Dining,0,15,Personal Care
+TXN000036202,card dr trivora plaza online household consumables,Groceries,5,15,Personal Care
+TXN000036310,card merovia bay online dr,Utilities,9,4,Shopping
+TXN000036367,upi almora corner services payment for burger combo dr,Food & Dining,0,15,Personal Care
+TXN000036380,cr via imps for trivora heights services,Rent & Housing,10,16,Transfers
+TXN000036392,upi orevanta gate online device payment dr,Shopping,4,15,Personal Care
+TXN000036463,payment for paying guest fee demo urban stay pg card dr,Rent & Housing,10,1,Travel & Transport
+TXN000036509,upi dr joventra corner services,Food & Dining,0,15,Personal Care
+TXN000036523,upi almora horizon online dr,Shopping,4,15,Personal Care
+TXN000036578,upi dr trivora plaza online payment for household products,Groceries,5,15,Personal Care
+TXN000036710,neft avirex valley online cr,Investment,3,11,Salary & Income
+TXN000036787,upi orevanta gate towards device payment dr,Shopping,4,15,Personal Care
+TXN000037048,card prepaid topup merovia bay networks,Utilities,9,6,Healthcare
+TXN000037148,card almora horizon dr,Shopping,4,15,Personal Care
+TXN000037306,dr via upi for kelvorahubpower,Fuel,14,15,Personal Care
+TXN000037401,dr via upi for lpg payment irevanta bay,Utilities,9,15,Personal Care
+TXN000037544,card dr avenora crest premium,Subscriptions,13,12,Insurance
+TXN000037565,dr via neft for avenora point services money sent home,Transfers,16,3,Investment
+TXN000037567,card meroviabaynetwroks dr,Utilities,9,15,Personal Care
+TXN000037764,upi dr lumetra gate online,Fuel,14,15,Personal Care
+TXN000037860,demo urban stay pg paying guest fee card dr,Rent & Housing,10,1,Travel & Transport
+TXN000037890,upi joventra plaza clinic dr,Healthcare,6,15,Personal Care
+TXN000037984,upi dr trivora plaza home cleaning products,Groceries,5,15,Personal Care
+TXN000038212,card dr calvora heights,Travel & Transport,1,15,Personal Care
+TXN000038235,upi towards fruit purchase noventra circle services dr bank,Groceries,5,4,Shopping
+TXN000038320,card aivrexhorizononline towards cloud drive charg,Subscriptions,13,15,Personal Care
+TXN000038363,upi dr trivora plaza payment for household consumables,Groceries,5,15,Personal Care
+TXN000038532,upi solvanta horizon online dr bank,Travel & Transport,1,4,Shopping
+TXN000038560,upi solvanta crset online dr,Shopping,4,0,Food & Dining
+TXN000038607,upi dr payment for equity order almora circle capital,Investment,3,0,Food & Dining
+TXN000038714,upi orevanta gate online dr,Shopping,4,15,Personal Care
+TXN000038728,upi avenora hub online dr,Transfers,16,15,Personal Care
+TXN000038804,upi miravex nest wellness dr,Healthcare,6,15,Personal Care
+TXN000038856,upi lumetra gate services dr,Fuel,14,1,Travel & Transport
+TXN000038996,joventra plaza services upi dr,Healthcare,6,15,Personal Care
+TXN000039052,upi solvanta horizon dr,Travel & Transport,1,15,Personal Care
+TXN000039086,upi calvora heights services payment for cab payment dr,Travel & Transport,1,15,Personal Care
+TXN000039139,neft cr delvora bay,Rent & Housing,10,11,Salary & Income
+TXN000039213,upi dr elvanta horizon,Travel & Transport,1,15,Personal Care
+TXN000039238,card zenliva park serivces towards power charges dr,Utilities,9,15,Personal Care
+TXN000039300,card livessa field services dr,Education,7,15,Personal Care
+TXN000039368,upi almora circle share market purchase dr,Investment,3,5,Groceries
+TXN000039541,livessa bay card dr,Subscriptions,13,15,Personal Care
+TXN000039565,card luemtra gate dr,Fuel,14,15,Personal Care
+TXN000039759,card lumetra gate dr,Fuel,14,1,Travel & Transport
+TXN000039835,card dr brivanta square kitchen,Food & Dining,0,15,Personal Care
+TXN000039933,upi dr irevanta nest,Utilities,9,15,Personal Care
+TXN000039964,card dr elvanta horizon,Travel & Transport,1,15,Personal Care
+TXN000039996,trivora plaza services upi dr,Groceries,5,15,Personal Care
+TXN000040185,neft cr lease proceeds credit delvora bay services,Rent & Housing,10,11,Salary & Income
+TXN000040226,card towards paying guest fee demo urban stay pg,Rent & Housing,10,7,Education
+TXN000040336,upi taxi ride calvora heights services dr,Travel & Transport,1,15,Personal Care
+TXN000040366,upi brivanta square kitchen dr,Food & Dining,0,15,Personal Care
+TXN000040759,dr via upi for velmora park services,Groceries,5,15,Personal Care
+TXN000040765,upi dr towards room payment crievia bay,Rent & Housing,10,9,Utilities
+TXN000040804,card dr toawrds room payment demo urban stay pg,Rent & Housing,10,1,Travel & Transport
+TXN000040843,upi dr almora circle services,Investment,3,15,Personal Care
+TXN000040848,card dr irevantabaynetworks,Utilities,9,15,Personal Care
+TXN000040858,card dr sovlanta bridge,Education,7,15,Personal Care
+TXN000040871,upi vierlla peak dr,Insurance,12,15,Personal Care
+TXN000040876,bank internal trevona bridge online towards ppf installment dr,Investment,3,2,EMI & Loans
+TXN000041061,card miravex nest dr,Healthcare,6,15,Personal Care
+TXN000041100,upi dr arvessagroveassetmanagement,Investment,3,15,Personal Care
+TXN000041120,upi irevanta nest online dr,Utilities,9,15,Personal Care
+TXN000041195,dr via upi for towards song streaming charges avenora crest premium,Subscriptions,13,12,Insurance
+TXN000041312,upi dr elvanta grove online,Education,7,15,Personal Care
+TXN000041339,card demo urban stay pg towards room payment dr,Rent & Housing,10,1,Travel & Transport
+TXN000041347,upi payment for taxi ride avenora park exprses dr,Travel & Transport,1,15,Personal Care
+TXN000041367,card solvanta crest mart dr,Shopping,4,10,Rent & Housing
+TXN000041377,card noventra heights online dr,Healthcare,6,15,Personal Care
+TXN000041410,upi payment for device payment orevanta gate services dr,Shopping,4,15,Personal Care
+TXN000041494,card dr pg room dues demo urban stay pg,Rent & Housing,10,1,Travel & Transport
+TXN000041516,upi dr calvoraheightsmobility taxi,Travel & Transport,1,15,Personal Care
+TXN000041587,upi calvora heights taxi ride dr,Travel & Transport,1,15,Personal Care
+TXN000041594,solvanta crest services up,Shopping,4,18,Refunds
+TXN000041659,card dr towards fruit purchase velmora park,Groceries,5,4,Shopping
+TXN000041727,dr via upi for cirevia bay online towards monthly pg charges,Rent & Housing,10,15,Personal Care
+TXN000041787,neft demo external acconut cr,Transfers,16,11,Salary & Income
+TXN000042067,card elvanta valley services towards food,Groceries,5,0,Food & Dining
+TXN000042071,card joventra corner dr,Food & Dining,0,15,Personal Care
+TXN000042081,card cirevia bay room payment dr,Rent & Housing,10,15,Personal Care
+TXN000042234,upi dr towards prepaid topup merovia bay,Utilities,9,6,Healthcare
+TXN000042362,card demo urban stay pg towards room payment dr,Rent & Housing,10,1,Travel & Transport
+TXN000042435,upi demo urban stay pg paying guest accommodation dr,Rent & Housing,10,1,Travel & Transport
+TXN000042628,card merovia bay online,Utilities,9,6,Healthcare
+TXN000042720,upi lumetra gate services dr,Fuel,14,1,Travel & Transport
+TXN000042738,dr via upi for irevanta heights,Shopping,4,15,Personal Care
+TXN000042803,card dr miravex nest services,Healthcare,6,15,Personal Care
+TXN000042945,dr via card for elvanta valley online,Groceries,5,15,Personal Care
+TXN000043198,upi irevanta heights dr,Shopping,4,15,Personal Care
+TXN000043237,upi elvanta bay dr,Entertainment,8,15,Personal Care
+TXN000043258,upi avenoracrestpremium payment for song streaming charges dr,Subscriptions,13,12,Insurance
+TXN000043284,dr via card for joventra corner,Food & Dining,0,15,Personal Care
+TXN000043423,bank internal orvella park dr,EMI & Loans,2,19,Bank Charges
+TXN000043462,upi fruit purchase velmora park online dr,Groceries,5,4,Shopping
+TXN000043488,dr via upi for kelvora hub,Fuel,14,15,Personal Care
+TXN000043532,upi joventra plaza doctor visit fee dr,Healthcare,6,7,Education
+TXN000043558,card dr demo urban stay pg,Rent & Housing,10,1,Travel & Transport
+TXN000043748,internet banking dr avressa grove,Investment,3,7,Education
+TXN000043865,bank upi avenora point online dr,Transfers,16,4,Shopping
+TXN000043887,card dr irevanta heights online,Shopping,4,15,Personal Care
+TXN000044005,upi noventra circle services dr,Groceries,5,15,Personal Care
+TXN000044072,upi elvanta horizon mobility dr,Travel & Transport,1,15,Personal Care
+TXN000044094,card irevantabaynetworks lpg payment dr,Utilities,9,15,Personal Care
+TXN000044159,card dr cirevia bay towards paying guest fee,Rent & Housing,10,7,Education
+TXN000044189,card joventra corner dr,Food & Dining,0,15,Personal Care
+TXN000044215,galvessa plaza online card dr,Subscriptions,13,15,Personal Care
+TXN000044244,upi trivora plaza services towards household products dr,Groceries,5,15,Personal Care
+TXN000044264,dr via upi for calvora heights,Travel & Transport,1,15,Personal Care
+TXN000044389,upi zenliva park services dr,Utilities,9,15,Personal Care
+TXN000044458,card livessa field services textbook order dr,Education,7,15,Personal Care
+TXN000044553,upi avenora park towards ride payment dr,Travel & Transport,1,15,Personal Care
+TXN000044607,upi dr irevanta nest online,Utilities,9,15,Personal Care
+TXN000044782,upi dr merovia bay online,Utilities,9,4,Shopping
+TXN000044809,bank internal dr elvanta park asset management ppf installment,Investment,3,2,EMI & Loans
+TXN000044838,bank imps cr trivora heights,Rent & Housing,10,16,Transfers
+TXN000044910,upi almora circle services equity order dr,Investment,3,0,Food & Dining
+TXN000044947,card demo urban stay pg dr,Rent & Housing,10,1,Travel & Transport
+TXN000044959,card dr avenroa park trip charge,Travel & Transport,1,7,Education
+TXN000044973,card virella central services docotr visit fee dr,Healthcare,6,7,Education
+TXN000045033,upi dr elvantahorizonmobility,Travel & Transport,1,15,Personal Care
+TXN000045111,card trivora plaza online dr,Groceries,5,15,Personal Care
+TXN000045118,bank dr towards ppf installment trevona br,Investment,3,2,EMI & Loans
+TXN000045146,card dr elvanta valley,Groceries,5,15,Personal Care
+TXN000045269,upi brivanta square kitchen,Food & Dining,0,15,Personal Care
+TXN000045290,dr via net banking for zenvora plaza online,Education,7,3,Investment
+TXN000045318,card dr velmora park,Groceries,5,15,Personal Care
+TXN000045371,upi avenora hub services peer money movement dr,Transfers,16,15,Personal Care
+TXN000045394,upi towards taxi ride avenora park online dr,Travel & Transport,1,15,Personal Care
+TXN000045521,card dr merovia bay online payment for prepaid topup,Utilities,9,6,Healthcare
+TXN000045564,upi brivanta square online dr,Food & Dining,0,15,Personal Care
+TXN000045610,upi dr galvessa plaza services towards song streaming charges,Subscriptions,13,15,Personal Care
+TXN000046149,almora corner online upi dr,Food & Dining,0,15,Personal Care
+TXN000046340,card elvanta valley dr,Groceries,5,15,Personal Care
+TXN000046395,dr via upi for galvessa bridge online,Fuel,14,15,Personal Care
+TXN000046483,card dr payment for burger combo almora corner online,Food & Dining,0,15,Personal Care
+TXN000046523,card almora corner,Food & Dining,0,15,Personal Care
+TXN000046687,card dr orevanta gate online,Shopping,4,15,Personal Care
+TXN000046703,card paying guest fee cirevia bay online dr,Rent & Housing,10,7,Education
+TXN000046745,upi dr joventra cornre online,Food & Dining,0,15,Personal Care
+TXN000046769,card dr elvanta horizon,Travel & Transport,1,15,Personal Care
+TXN000046795,upi galvessa bridge online dr,Fuel,14,15,Personal Care
+TXN000047162,upi dr avenora hub peer money movement,Transfers,16,15,Personal Care
+TXN000047172,upi brivanta square kitchen dr,Food & Dining,0,15,Personal Care
+TXN000047354,bank cr ferovia square services,Refunds,18,11,Salary & Income
+TXN000047364,upi arvessagroveassetmanagement dr,Investment,3,15,Personal Care
+TXN000047418,dr via upi for kelvora hub online,Fuel,14,15,Personal Care
+TXN000047489,card towards monthly pg charges demo urban stay pg dr,Rent & Housing,10,9,Utilities
+TXN000047550,upi lpg payment irevanta bay dr,Utilities,9,15,Personal Care
+TXN000047625,arvessa grove online upi dr,Investment,3,15,Personal Care
+TXN000047641,upi galvessa bridge dr,Fuel,14,15,Personal Care
+TXN000047701,trevona bridge bank internal dr,Investment,3,19,Bank Charges
+TXN000047816,calvoraheightsmobility upi dr,Travel & Transport,1,15,Personal Care
+TXN000047988,neft delvora bay lease proceeds credit cr,Rent & Housing,10,11,Salary & Income
+TXN000048162,upi towards fruit purchase velmora park dr bank,Groceries,5,4,Shopping
+TXN000048343,upi dr calvora heights mobility payment for airport cab,Travel & Transport,1,15,Personal Care
+TXN000048394,upi dr kelvora hub,Fuel,14,15,Personal Care
+TXN000048578,card dr elvanta grove online,Education,7,15,Personal Care
+TXN000048615,upi dr payment for share market purchase almora circle,Investment,3,5,Groceries
+TXN000048696,zenliva park upi dr,Utilities,9,15,Personal Care
+TXN000048758,upi payment for song streaming charges galvessa plaza services dr,Subscriptions,13,15,Personal Care
+TXN000048779,card livessa field,Education,7,15,Personal Care
+TXN000048816,card dr demo urban stay pg payment for paying guest accommodation,Rent & Housing,10,1,Travel & Transport
+TXN000048823,merovia bay card dr,Utilities,9,6,Healthcare
+TXN000048874,upi dr elvanta bay services sports event,Entertainment,8,15,Personal Care
+TXN000049040,dr via upi for irevanta nest,Utilities,9,15,Personal Care
+TXN000049119,imps cr avirex valley asset management,Investment,3,11,Salary & Income
+TXN000049327,dr via upi for solvanta crest,Shopping,4,0,Food & Dining
+TXN000049350,neft zenvora plaza services dr,Education,7,3,Investment
+TXN000049419,upi nexlora bay dr,Insurance,12,15,Personal Care
+TXN000049475,trivora plaza towards household products upi dr,Groceries,5,15,Personal Care
+TXN000049583,upi elvantabayevents dr,Entertainment,8,15,Personal Care
+TXN000049602,upi dr noventra circle online,Groceries,5,15,Personal Care
+TXN000049603,internal transfer orvella park lending dr,EMI & Loans,2,19,Bank Charges
+TXN000049722,upi zenvora park online dr,Entertainment,8,15,Personal Care
+TXN000049757,card dr livessabaydigital,Subscriptions,13,15,Personal Care
+TXN000049793,card avenora park express towards ride payment dr,Travel & Transport,1,15,Personal Care
+TXN000049799,card calvora heights online,Travel & Transport,1,15,Personal Care
+TXN000049815,card elvanta valley services dr bank,Groceries,5,15,Personal Care
+TXN000049894,card dr brivanta square services,Food & Dining,0,15,Personal Care
+TXN000049900,card galvessa plaza online,Subscriptions,13,15,Personal Care
+TXN000049901,zenvora park online upi dr,Entertainment,8,15,Personal Care
+TXN000049904,upi solvanta crest services dr,Shopping,4,0,Food & Dining
+TXN000049934,card dr joventra corner services,Food & Dining,0,15,Personal Care
+TXN000049943,upi joventra corner online dr,Food & Dining,0,15,Personal Care
+TXN000050016,card dr avenoracrestpremium,Subscriptions,13,12,Insurance
+TXN000050309,upi dr zenvorapiontmedia,Entertainment,8,6,Healthcare
+TXN000050341,upi dr doctor visit fee virella central,Healthcare,6,7,Education
+TXN000050467,bank internal delvorapointmarketplace cr,Refunds,18,11,Salary & Income
+TXN000050573,upi dr stock purchase almora circle services,Investment,3,4,Shopping
+TXN000050937,card zenliva park online dr,Utilities,9,15,Personal Care
+TXN000051097,card galvessaplazapremium,Subscriptions,13,12,Insurance
+TXN000051147,dr via card for irevanta bay online,Utilities,9,15,Personal Care
+TXN000051159,upi orevanta gate dr,Shopping,4,15,Personal Care
+TXN000051461,card merovia bay networks,Utilities,9,6,Healthcare
+TXN000051500,upi dr demo urban stay pg,Rent & Housing,10,1,Travel & Transport
+TXN000051559,upi dr calvora heights mobility,Travel & Transport,1,15,Personal Care
+TXN000051632,dr via card for virella peak services,Insurance,12,15,Personal Care
+TXN000051664,upi dr textbook order livessa filed online,Education,7,0,Food & Dining
+TXN000051778,upi dr song streaming charges livessabaydigital,Subscriptions,13,15,Personal Care
+TXN000051795,dr via upi for calvoraheightsmobility airport cab,Travel & Transport,1,15,Personal Care
+TXN000052018,card payment for household lpg bill irevanta bay dr,Utilities,9,6,Healthcare
+TXN000052051,card dr elvanta bay online,Entertainment,8,15,Personal Care
+TXN000052063,card dr avenora park services ride payment,Travel & Transport,1,15,Personal Care
+TXN000052176,payment for device payment orevanta gate services upi dr,Shopping,4,15,Personal Care
+TXN000052244,internal transfer elvanta park services dr,Investment,3,19,Bank Charges
+TXN000052277,bank internal orvella park dr,EMI & Loans,2,19,Bank Charges
+TXN000052513,card virella central towards consultatoin fee,Healthcare,6,7,Education
+TXN000052531,solvanta nest bank internal,Salary & Income,11,19,Bank Charges
+TXN000052709,dr via card for demo urban stay pg payment for room payment,Rent & Housing,10,1,Travel & Transport
+TXN000052833,upi dr velmora park services,Groceries,5,15,Personal Care
+TXN000052858,card elavnta bay events dr,Entertainment,8,15,Personal Care
+TXN000052862,card song streaming charges galvessa plaza online,Subscriptions,13,15,Personal Care
+TXN000053068,upi dr money sent home avenora point online,Transfers,16,1,Travel & Transport
+TXN000053138,brivantasquarekitchen upi dr,Food & Dining,0,15,Personal Care
+TXN000053185,dr via upi for velmora park online,Groceries,5,15,Personal Care
+TXN000053270,neft avirexvalleyassetmanagement cr,Investment,3,11,Salary & Income
+TXN000053296,brivanta square kitchen card dr,Food & Dining,0,15,Personal Care
+TXN000053454,card dr avenoracrestpremium,Subscriptions,13,12,Insurance
+TXN000053514,upi money sent avneora hub online dr,Transfers,16,15,Personal Care
+TXN000053600,card dr zenvora point online,Entertainment,8,1,Travel & Transport
+TXN000053724,upi demo urban stay pg dr,Rent & Housing,10,1,Travel & Transport
+TXN000053786,card lumetra gate services dr,Fuel,14,1,Travel & Transport
+TXN000053842,card meroviabaynetworks dr,Utilities,9,15,Personal Care
+TXN000053849,imps avirex valley services cr,Investment,3,11,Salary & Income
+TXN000053951,card dr towards paying guest fee cirevia bay,Rent & Housing,10,7,Education
+TXN000053997,card dr miravex nest,Healthcare,6,15,Personal Care
+TXN000054087,upi calvora heights mobility dr,Travel & Transport,1,15,Personal Care
+TXN000054146,card dr calvora heights taxi ride,Travel & Transport,1,15,Personal Care
+TXN000054291,bank internal dr orvellaparklending,EMI & Loans,2,19,Bank Charges
+TXN000054508,bank internal elvanta park asset management payment for ppf installment dr,Investment,3,2,EMI & Loans
+TXN000054559,card dr velmora park online,Groceries,5,15,Personal Care
+TXN000054687,bank upi dr power bill payment irevanta nest services,Utilities,9,4,Shopping
+TXN000054766,card dr livessabaydigital,Subscriptions,13,15,Personal Care
+TXN000054783,internal transfer trevona bridge towards ppf installment dr,Investment,3,2,EMI & Loans
+TXN000054789,irevanta central payments bank internal cr,Refunds,18,11,Salary & Income
+TXN000054901,zenliva park services upi dr,Utilities,9,15,Personal Care
+TXN000054993,upi dr elvanta horizon online,Travel & Transport,1,15,Personal Care
+TXN000055055,livessabaydigital upi dr,Subscriptions,13,15,Personal Care
+TXN000055202,upi joventra plaza clinic payment for onlien doctor dr,Healthcare,6,15,Personal Care
+TXN000055238,upi zevnora park dr,Entertainment,8,15,Personal Care
+TXN000055243,upi dr orevanta gate services bank,Shopping,4,8,Entertainment
+TXN000055438,card solvanta horizon online dr,Travel & Transport,1,15,Personal Care
+TXN000055660,card dr merovia bay services,Utilities,9,6,Healthcare
+TXN000055735,card irevanta heights online,Shopping,4,15,Personal Care
+TXN000055875,card dr avenora park payment for airport cab,Travel & Transport,1,15,Personal Care
+TXN000055981,rtgs dr cirevia vista bneeficiary,Transfers,16,5,Groceries
+TXN000056012,upi dr almora horizon online,Shopping,4,15,Personal Care
+TXN000056133,upi dr twoards pg room dues demo urban stay pg,Rent & Housing,10,1,Travel & Transport
+TXN000056145,upi dr monthly pg charges demo urban stay pg,Rent & Housing,10,1,Travel & Transport
+TXN000056161,upi dr towards pg room dues demo urban stay pg,Rent & Housing,10,1,Travel & Transport
+TXN000056496,card dr textbook order livessa field,Education,7,15,Personal Care
+TXN000056522,virella peak card dr bank,Insurance,12,1,Travel & Transport
+TXN000056529,dr via card for velmora park,Groceries,5,15,Personal Care
+TXN000056591,upi dr avenora park online,Travel & Transport,1,15,Personal Care
+TXN000056705,upi avenora point dr,Transfers,16,1,Travel & Transport
+TXN000056840,upi dr galvessa plaza premium,Subscriptions,13,12,Insurance
+TXN000057118,dr via upi for trivora plaza online payment for household products,Groceries,5,15,Personal Care
+TXN000057371,card dr kelvora point services,Insurance,12,15,Personal Care
+TXN000057488,upi calvoraheightsmobility towards airport cab dr,Travel & Transport,1,15,Personal Care
+TXN000057509,rtgs dr demo external ac,Transfers,16,19,Bank Charges
+TXN000057608,dr via card for velmora park,Groceries,5,15,Personal Care
+TXN000057637,card dr almora horizon,Shopping,4,15,Personal Care
+TXN000057650,galvessa plaza online card dr,Subscriptions,13,15,Personal Care
+TXN000057705,card dr merovia bay online towards prepaid topup,Utilities,9,6,Healthcare
+TXN000057803,kelvorapointprotection upi dr,Insurance,12,9,Utilities
+TXN000057864,card dr burger combo almora corner online,Food & Dining,0,15,Personal Care
+TXN000057869,upi dr demo urbna stay pg,Rent & Housing,10,15,Personal Care
+TXN000058029,upi dr solvanta horizon,Travel & Transport,1,15,Personal Care
+TXN000058039,upi dr payment for fruit purchase noventra circel online,Groceries,5,4,Shopping
+TXN000058063,card kelvora point online dr,Insurance,12,1,Travel & Transport
+TXN000058232,upi dr avenora park,Travel & Transport,1,15,Personal Care
+TXN000058275,upi dr joventra plaza clinic towards online doctor,Healthcare,6,15,Personal Care
+TXN000058289,upi dr airport cab calvora heights online,Travel & Transport,1,15,Personal Care
+TXN000058292,upi dr calvora heights online,Travel & Transport,1,15,Personal Care
+TXN000058322,upi dr demo urban stay pg,Rent & Housing,10,1,Travel & Transport
+TXN000058330,upi payment for ride payment avenora park online dr,Travel & Transport,1,15,Personal Care
+TXN000058378,internal transfer irevanta central services cr,Refunds,18,11,Salary & Income
+TXN000058395,upi dr galvessa plaza services song streaming charges,Subscriptions,13,15,Personal Care
+TXN000058467,bank cr ferovia square online unsuccessful transfer reutrned,Refunds,18,16,Transfers
+TXN000058480,elvantabayevents towards sports event upi dr,Entertainment,8,15,Personal Care
+TXN000058682,upi paying guest fee cirevia bay online dr,Rent & Housing,10,7,Education
+TXN000058756,nexlora park lending bank internal dr,EMI & Loans,2,19,Bank Charges
+TXN000058767,netbanknig arvessa grove services towards etf purchase dr,Investment,3,4,Shopping
+TXN000058790,upi dr noventra heights services,Healthcare,6,15,Personal Care
+TXN000058824,card elvanta horizon mobility dr,Travel & Transport,1,15,Personal Care
+TXN000058876,card elvanta valley services,Groceries,5,15,Personal Care
+TXN000058890,card dr noventra heights services lab test,Healthcare,6,15,Personal Care
+TXN000058985,card dr merovia bay payment for prpeaid plan,Utilities,9,13,Subscriptions
+TXN000059022,card dr brivanta point payment for gym fee,Personal Care,15,1,Travel & Transport
+TXN000059128,upi brivanta point services towards gym fee dr,Personal Care,15,7,Education
+TXN000059219,card dr calvora heights cab payment,Travel & Transport,1,15,Personal Care
+TXN000059256,payment for gym fee brivanta point services card dr,Personal Care,15,1,Travel & Transport
+TXN000059279,card velmora park dr,Groceries,5,15,Personal Care
+TXN000059293,card demo urban stay pg paying guest accommodation dr,Rent & Housing,10,1,Travel & Transport
+TXN000059651,card payment for taxi ride calvora heights services dr,Travel & Transport,1,15,Personal Care
+TXN000059677,card calvora heights services payment for cab payment dr,Travel & Transport,1,15,Personal Care
+TXN000059727,upi livessa bay online towards song streaming charges dr,Subscriptions,13,6,Healthcare
