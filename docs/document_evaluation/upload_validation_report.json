@@ -1,0 +1,27 @@
+[
+  {
+    "test": "Empty file",
+    "status": "PASSED",
+    "reason": "Empty file"
+  },
+  {
+    "test": "Unsupported file extension",
+    "status": "PASSED",
+    "reason": "Unsupported file format"
+  },
+  {
+    "test": "Oversized file",
+    "status": "PASSED",
+    "reason": "Maximum file size is 10 MB"
+  },
+  {
+    "test": "Missing required columns",
+    "status": "PASSED",
+    "reason": "Missing required column: transaction_date"
+  },
+  {
+    "test": "Missing transaction direction",
+    "status": "PASSED",
+    "reason": "Require debit and credit columns, or amount and transaction type columns"
+  }
+]

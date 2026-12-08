@@ -9,3 +9,7 @@ plotly
 matplotlib
 seaborn
 pydantic==2.10.4
+pypdf==7.3.1
+pdfplumber==0.11.11
+openpyxl==3.1.5
+python-multipart==0.0.34
