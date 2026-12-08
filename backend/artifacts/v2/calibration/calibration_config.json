@@ -1,0 +1,51 @@
+{
+  "version": "2.0.0",
+  "calibration_source": "validation",
+  "primary_model": "linear_svm",
+  "secondary_model": "distilbert",
+  "svm": {
+    "metrics": {
+      "accuracy": 0.9955481357818586,
+      "log_loss": 0.030223139906280196,
+      "ece": 0.018559101937800394,
+      "mean_confidence": 0.9784382540119565
+    },
+    "policy": {
+      "threshold": 0.5,
+      "accepted_accuracy": 0.9994407158836689,
+      "coverage": 0.994991652754591,
+      "status": "TARGET_MET_ON_POLICY_SUBSET"
+    },
+    "policy_audit": {
+      "accepted_records": 1782,
+      "coverage": 0.991652754590985,
+      "accepted_accuracy": 1.0
+    }
+  },
+  "distilbert": {
+    "temperature": 1.108831920756916,
+    "before": {
+      "accuracy": 0.9654980523094046,
+      "log_loss": 0.1282905787229538,
+      "ece": 0.01413889959015045,
+      "mean_confidence": 0.9778304696083069
+    },
+    "after": {
+      "accuracy": 0.9654980523094046,
+      "log_loss": 0.12615349888801575,
+      "ece": 0.012255785477844654,
+      "mean_confidence": 0.9722903370857239
+    },
+    "policy": {
+      "threshold": 0.85,
+      "accepted_accuracy": 0.9900642898889538,
+      "coverage": 0.9521424596549806,
+      "status": "TARGET_MET_ON_POLICY_SUBSET"
+    },
+    "policy_audit": {
+      "accepted_records": 1714,
+      "coverage": 0.9538119087367836,
+      "accepted_accuracy": 0.9929988331388565
+    }
+  }
+}

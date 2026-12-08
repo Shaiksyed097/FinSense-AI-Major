@@ -1,0 +1,32 @@
+{
+  "test": {
+    "records": 7015,
+    "calibrated_accuracy": 0.9945830363506771,
+    "calibrated_macro_f1": 0.9946156193794206,
+    "accepted_records": 6944,
+    "review_records": 71,
+    "coverage": 0.9898788310762652,
+    "accepted_accuracy": 0.9987039170506913
+  },
+  "unseen_merchant_test": {
+    "records": 6176,
+    "calibrated_accuracy": 0.9271373056994818,
+    "calibrated_macro_f1": 0.9290026674963793,
+    "accepted_records": 5762,
+    "review_records": 414,
+    "coverage": 0.9329663212435233,
+    "accepted_accuracy": 0.9720583130857341
+  },
+  "uncertainty": {
+    "records": 3217,
+    "review_records": 1633,
+    "classified_records": 1584,
+    "review_rate": 0.5076157911097295
+  },
+  "limitations": [
+    "Synthetic evaluation only.",
+    "Test coverage uses confidence threshold alone.",
+    "Excluded records are not all necessarily unclassifiable.",
+    "Hybrid policy requires separate full evaluation."
+  ]
+}

@@ -53,3 +53,12 @@ data/synthetic/*.csv
 
 # Reproducible model-ready datasets
 data/processed/*.csv
+
+# Temporary transformer training archives
+/FinSense-Transformer-Data.zip
+
+# Regenerable model evaluation cache
+/backend/artifacts/v2/evaluation_cache/
+
+# Transformer training arguments
+/backend/artifacts/v2/distilbert/training_args.bin

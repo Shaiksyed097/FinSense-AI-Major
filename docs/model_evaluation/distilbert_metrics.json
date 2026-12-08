@@ -1,0 +1,95 @@
+{
+  "model_name": "distilbert",
+  "model_version": "2.0.0",
+  "parameter_count": 66968852,
+  "device": "cpu",
+  "batch_size": 64,
+  "max_length": 64,
+  "training_metadata": {
+    "model_name": "distilbert",
+    "base_model": "distilbert-base-uncased",
+    "model_version": "2.0.0",
+    "nlp_version": "2.0.0",
+    "num_labels": 20,
+    "max_length": 64,
+    "training_records": 34683,
+    "validation_records": 7187,
+    "validation_metrics": {
+      "eval_loss": 0.12526348233222961,
+      "eval_accuracy": 0.9657715319326562,
+      "eval_macro_precision": 0.9675436992261577,
+      "eval_macro_recall": 0.9643121518569935,
+      "eval_macro_f1": 0.9657460321736924
+    },
+    "training_metrics": {
+      "train_runtime": 185.5175,
+      "train_samples_per_second": 560.858,
+      "train_steps_per_second": 17.529,
+      "total_flos": 476447962640760.0,
+      "train_loss": 0.3112552175515985,
+      "epoch": 3.0
+    },
+    "training_seconds": 186.191297288,
+    "selection_metric": "validation_macro_f1",
+    "id2label": {
+      "0": "Food & Dining",
+      "1": "Travel & Transport",
+      "2": "EMI & Loans",
+      "3": "Investment",
+      "4": "Shopping",
+      "5": "Groceries",
+      "6": "Healthcare",
+      "7": "Education",
+      "8": "Entertainment",
+      "9": "Utilities",
+      "10": "Rent & Housing",
+      "11": "Salary & Income",
+      "12": "Insurance",
+      "13": "Subscriptions",
+      "14": "Fuel",
+      "15": "Personal Care",
+      "16": "Transfers",
+      "17": "Cash Withdrawal",
+      "18": "Refunds",
+      "19": "Bank Charges"
+    }
+  },
+  "results": {
+    "validation": {
+      "records": 7187,
+      "accuracy": 0.9657715319326562,
+      "macro_precision": 0.9675436992261577,
+      "macro_recall": 0.9643121518569935,
+      "macro_f1": 0.9657460321736924,
+      "weighted_f1": 0.9657304143346612,
+      "batch_inference_seconds": 163.1799581999985,
+      "milliseconds_per_record": 22.704878001947755
+    },
+    "test": {
+      "records": 7015,
+      "accuracy": 0.9680684248039915,
+      "macro_precision": 0.9695892222935658,
+      "macro_recall": 0.9671406827757174,
+      "macro_f1": 0.9682037319606611,
+      "weighted_f1": 0.9680167873770484,
+      "batch_inference_seconds": 158.84676229999968,
+      "milliseconds_per_record": 22.643872031361322
+    },
+    "unseen_merchant_test": {
+      "records": 6176,
+      "accuracy": 0.935071243523316,
+      "macro_precision": 0.9360272933096014,
+      "macro_recall": 0.9340702216020628,
+      "macro_f1": 0.9347886941389889,
+      "weighted_f1": 0.935168263538448,
+      "batch_inference_seconds": 145.29790160000266,
+      "milliseconds_per_record": 23.52621463730613
+    }
+  },
+  "limitations": [
+    "All benchmark datasets are synthetic.",
+    "Unseen merchant evaluation may share context families.",
+    "Softmax confidence is not calibrated.",
+    "Inference timing measures batch throughput."
+  ]
+}
