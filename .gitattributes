@@ -1,2 +1,11 @@
 backend/artifacts/distilbert_txn_model/*.safetensors filter=lfs diff=lfs merge=lfs -text
 *.safetensors filter=lfs diff=lfs merge=lfs -text
+
+# Binary document formats
+*.pdf binary
+*.xlsx binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.joblib binary
+*.pkl binary
