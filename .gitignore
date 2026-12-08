@@ -47,3 +47,6 @@ Thumbs.db
 checkpoints/
 wandb/
 runs/
+
+# Reproducible synthetic datasets
+data/synthetic/*.csv

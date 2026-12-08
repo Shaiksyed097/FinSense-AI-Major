@@ -1,0 +1,88 @@
+{
+  "total_records": 60000,
+  "original_columns": 29,
+  "categories": 20,
+  "subcategories": 98,
+  "merchant_groups": 575,
+  "accounts": 500,
+  "payment_modes": 12,
+  "eligible_records": 56783,
+  "excluded_records": 3217,
+  "unique_cleaned_narrations": 46188,
+  "mean_text_length": 62.2949,
+  "mean_word_count": 7.383466666666667,
+  "missing_values": {
+    "transaction_id": 0,
+    "account_id": 0,
+    "transaction_date": 0,
+    "transaction_text": 0,
+    "merchant": 0,
+    "merchant_group": 0,
+    "amount": 0,
+    "currency": 0,
+    "transaction_type": 0,
+    "payment_mode": 0,
+    "category": 0,
+    "subcategory": 0,
+    "template_id": 0,
+    "source": 0,
+    "is_synthetic": 0,
+    "category_id": 0,
+    "cleaned_text": 124,
+    "original_narration": 0,
+    "merchant_id": 0,
+    "template_family_id": 0,
+    "context_family_id": 9086,
+    "narration_mode": 0,
+    "merchant_visible": 0,
+    "merchant_is_fictional": 0,
+    "insufficient_information": 0,
+    "classification_eligible": 0,
+    "dataset_version": 0,
+    "normalized_label_conflict": 0,
+    "split": 0,
+    "text_length": 0,
+    "word_count": 0,
+    "legacy_cleaned_text": 0
+  },
+  "eligible_split_counts": {
+    "train": 39751,
+    "validation": 8556,
+    "test": 8476
+  },
+  "overlap_audit": {
+    "cleaned_text": {
+      "train_validation": 0,
+      "train_test": 0,
+      "validation_test": 0
+    },
+    "legacy_cleaned_text": {
+      "train_validation": 24,
+      "train_test": 31,
+      "validation_test": 10
+    },
+    "merchant_group": {
+      "train_validation": 574,
+      "train_test": 575,
+      "validation_test": 574
+    },
+    "template_family_id": {
+      "train_validation": 32,
+      "train_test": 32,
+      "validation_test": 32
+    },
+    "context_family_id": {
+      "train_validation": 766,
+      "train_test": 766,
+      "validation_test": 763
+    }
+  },
+  "limitations": [
+    "All transactions are synthetic.",
+    "Exact overlap prevention does not ensure independent generalization.",
+    "Merchant and context families may occur across partitions.",
+    "Account histories do not model complete financial behavior.",
+    "Monthly patterns are generated rather than observed.",
+    "Uncertainty cases require separate evaluation."
+  ]
+}
