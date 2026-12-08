@@ -1,0 +1,577 @@
+{
+  "SUMMARY": {
+    "status": "SUCCESS",
+    "response_source": "DETERMINISTIC",
+    "provider": null,
+    "model": null,
+    "external_processing_allowed": false,
+    "insight_type": "SUMMARY",
+    "answer": "Total transactions: 983\nSalary and income credits: INR 889,437.60\nTotal account credits: INR 889,437.60\nTotal account debits: INR 688,241.24\nNet cash flow: INR 201,196.36\nCash flow surplus rate: 22.62%\nRent & Housing debits: INR 187,296.00\nRent & Housing share of total debits: 27.21%\nFood & Dining debits: INR 99,165.20\nFood & Dining share of total debits: 14.41%",
+    "supporting_facts": [
+      {
+        "fact_id": "transaction_count",
+        "label": "Total transactions",
+        "value": 983.0,
+        "unit": "COUNT",
+        "group": "summary"
+      },
+      {
+        "fact_id": "total_income",
+        "label": "Salary and income credits",
+        "value": 889437.6,
+        "unit": "INR",
+        "group": "income"
+      },
+      {
+        "fact_id": "total_credit",
+        "label": "Total account credits",
+        "value": 889437.6,
+        "unit": "INR",
+        "group": "cash_flow"
+      },
+      {
+        "fact_id": "total_debit",
+        "label": "Total account debits",
+        "value": 688241.24,
+        "unit": "INR",
+        "group": "cash_flow"
+      },
+      {
+        "fact_id": "net_cash_flow",
+        "label": "Net cash flow",
+        "value": 201196.36,
+        "unit": "INR",
+        "group": "cash_flow"
+      },
+      {
+        "fact_id": "surplus_rate",
+        "label": "Cash flow surplus rate",
+        "value": 22.62,
+        "unit": "PERCENT",
+        "group": "cash_flow"
+      },
+      {
+        "fact_id": "category_0_amount",
+        "label": "Rent & Housing debits",
+        "value": 187296.0,
+        "unit": "INR",
+        "group": "category"
+      },
+      {
+        "fact_id": "category_0_share",
+        "label": "Rent & Housing share of total debits",
+        "value": 27.21,
+        "unit": "PERCENT",
+        "group": "category"
+      },
+      {
+        "fact_id": "category_1_amount",
+        "label": "Food & Dining debits",
+        "value": 99165.2,
+        "unit": "INR",
+        "group": "category"
+      },
+      {
+        "fact_id": "category_1_share",
+        "label": "Food & Dining share of total debits",
+        "value": 14.41,
+        "unit": "PERCENT",
+        "group": "category"
+      }
+    ],
+    "suggested_actions": [
+      "Track monthly credits and debits regularly."
+    ],
+    "traces": [],
+    "reported_total_tokens": 0,
+    "limitations": [
+      "Based on supplied transaction data.",
+      "Account debits are not necessarily consumption expenses.",
+      "External model usage may be incomplete.",
+      "Not a substitute for professional financial advice."
+    ]
+  },
+  "CASH_FLOW": {
+    "status": "SUCCESS",
+    "response_source": "DETERMINISTIC",
+    "provider": null,
+    "model": null,
+    "external_processing_allowed": false,
+    "insight_type": "CASH_FLOW",
+    "answer": "Total account credits: INR 889,437.60\nTotal account debits: INR 688,241.24\nNet cash flow: INR 201,196.36\nCash flow surplus rate: 22.62%",
+    "supporting_facts": [
+      {
+        "fact_id": "total_credit",
+        "label": "Total account credits",
+        "value": 889437.6,
+        "unit": "INR",
+        "group": "cash_flow"
+      },
+      {
+        "fact_id": "total_debit",
+        "label": "Total account debits",
+        "value": 688241.24,
+        "unit": "INR",
+        "group": "cash_flow"
+      },
+      {
+        "fact_id": "net_cash_flow",
+        "label": "Net cash flow",
+        "value": 201196.36,
+        "unit": "INR",
+        "group": "cash_flow"
+      },
+      {
+        "fact_id": "surplus_rate",
+        "label": "Cash flow surplus rate",
+        "value": 22.62,
+        "unit": "PERCENT",
+        "group": "cash_flow"
+      }
+    ],
+    "suggested_actions": [
+      "Track monthly credits and debits regularly."
+    ],
+    "traces": [],
+    "reported_total_tokens": 0,
+    "limitations": [
+      "Based on supplied transaction data.",
+      "Account debits are not necessarily consumption expenses.",
+      "External model usage may be incomplete.",
+      "Not a substitute for professional financial advice."
+    ]
+  },
+  "CATEGORY_ANALYSIS": {
+    "status": "SUCCESS",
+    "response_source": "DETERMINISTIC",
+    "provider": null,
+    "model": null,
+    "external_processing_allowed": false,
+    "insight_type": "CATEGORY_ANALYSIS",
+    "answer": "Total account credits: INR 889,437.60\nTotal account debits: INR 688,241.24\nNet cash flow: INR 201,196.36\nCash flow surplus rate: 22.62%\nRent & Housing debits: INR 187,296.00\nRent & Housing share of total debits: 27.21%\nFood & Dining debits: INR 99,165.20\nFood & Dining share of total debits: 14.41%\nGroceries debits: INR 93,978.21\nGroceries share of total debits: 13.65%",
+    "supporting_facts": [
+      {
+        "fact_id": "total_credit",
+        "label": "Total account credits",
+        "value": 889437.6,
+        "unit": "INR",
+        "group": "cash_flow"
+      },
+      {
+        "fact_id": "total_debit",
+        "label": "Total account debits",
+        "value": 688241.24,
+        "unit": "INR",
+        "group": "cash_flow"
+      },
+      {
+        "fact_id": "net_cash_flow",
+        "label": "Net cash flow",
+        "value": 201196.36,
+        "unit": "INR",
+        "group": "cash_flow"
+      },
+      {
+        "fact_id": "surplus_rate",
+        "label": "Cash flow surplus rate",
+        "value": 22.62,
+        "unit": "PERCENT",
+        "group": "cash_flow"
+      },
+      {
+        "fact_id": "category_0_amount",
+        "label": "Rent & Housing debits",
+        "value": 187296.0,
+        "unit": "INR",
+        "group": "category"
+      },
+      {
+        "fact_id": "category_0_share",
+        "label": "Rent & Housing share of total debits",
+        "value": 27.21,
+        "unit": "PERCENT",
+        "group": "category"
+      },
+      {
+        "fact_id": "category_1_amount",
+        "label": "Food & Dining debits",
+        "value": 99165.2,
+        "unit": "INR",
+        "group": "category"
+      },
+      {
+        "fact_id": "category_1_share",
+        "label": "Food & Dining share of total debits",
+        "value": 14.41,
+        "unit": "PERCENT",
+        "group": "category"
+      },
+      {
+        "fact_id": "category_2_amount",
+        "label": "Groceries debits",
+        "value": 93978.21,
+        "unit": "INR",
+        "group": "category"
+      },
+      {
+        "fact_id": "category_2_share",
+        "label": "Groceries share of total debits",
+        "value": 13.65,
+        "unit": "PERCENT",
+        "group": "category"
+      }
+    ],
+    "suggested_actions": [
+      "Track monthly credits and debits regularly."
+    ],
+    "traces": [],
+    "reported_total_tokens": 0,
+    "limitations": [
+      "Based on supplied transaction data.",
+      "Account debits are not necessarily consumption expenses.",
+      "External model usage may be incomplete.",
+      "Not a substitute for professional financial advice."
+    ]
+  },
+  "MONTHLY_ANALYSIS": {
+    "status": "SUCCESS",
+    "response_source": "DETERMINISTIC",
+    "provider": null,
+    "model": null,
+    "external_processing_allowed": false,
+    "insight_type": "MONTHLY_ANALYSIS",
+    "answer": "2026-09 credits: INR 37,963.80\n2026-09 debits: INR 28,241.71\n2026-09 net cash flow: INR 9,722.09\n2026-10 credits: INR 37,963.80\n2026-10 debits: INR 24,089.92\n2026-10 net cash flow: INR 13,873.88\n2026-11 credits: INR 37,963.80\n2026-11 debits: INR 29,057.93\n2026-11 net cash flow: INR 8,905.87",
+    "supporting_facts": [
+      {
+        "fact_id": "month_2026-09_credit",
+        "label": "2026-09 credits",
+        "value": 37963.8,
+        "unit": "INR",
+        "group": "monthly"
+      },
+      {
+        "fact_id": "month_2026-09_debit",
+        "label": "2026-09 debits",
+        "value": 28241.71,
+        "unit": "INR",
+        "group": "monthly"
+      },
+      {
+        "fact_id": "month_2026-09_net",
+        "label": "2026-09 net cash flow",
+        "value": 9722.09,
+        "unit": "INR",
+        "group": "monthly"
+      },
+      {
+        "fact_id": "month_2026-10_credit",
+        "label": "2026-10 credits",
+        "value": 37963.8,
+        "unit": "INR",
+        "group": "monthly"
+      },
+      {
+        "fact_id": "month_2026-10_debit",
+        "label": "2026-10 debits",
+        "value": 24089.92,
+        "unit": "INR",
+        "group": "monthly"
+      },
+      {
+        "fact_id": "month_2026-10_net",
+        "label": "2026-10 net cash flow",
+        "value": 13873.88,
+        "unit": "INR",
+        "group": "monthly"
+      },
+      {
+        "fact_id": "month_2026-11_credit",
+        "label": "2026-11 credits",
+        "value": 37963.8,
+        "unit": "INR",
+        "group": "monthly"
+      },
+      {
+        "fact_id": "month_2026-11_debit",
+        "label": "2026-11 debits",
+        "value": 29057.93,
+        "unit": "INR",
+        "group": "monthly"
+      },
+      {
+        "fact_id": "month_2026-11_net",
+        "label": "2026-11 net cash flow",
+        "value": 8905.87,
+        "unit": "INR",
+        "group": "monthly"
+      }
+    ],
+    "suggested_actions": [
+      "Track monthly credits and debits regularly."
+    ],
+    "traces": [],
+    "reported_total_tokens": 0,
+    "limitations": [
+      "Based on supplied transaction data.",
+      "Account debits are not necessarily consumption expenses.",
+      "External model usage may be incomplete.",
+      "Not a substitute for professional financial advice."
+    ]
+  },
+  "INCOME_ANALYSIS": {
+    "status": "SUCCESS",
+    "response_source": "DETERMINISTIC",
+    "provider": null,
+    "model": null,
+    "external_processing_allowed": false,
+    "insight_type": "INCOME_ANALYSIS",
+    "answer": "Salary and income credits: INR 889,437.60\nTotal account credits: INR 889,437.60\nTotal account debits: INR 688,241.24\nNet cash flow: INR 201,196.36\nCash flow surplus rate: 22.62%",
+    "supporting_facts": [
+      {
+        "fact_id": "total_income",
+        "label": "Salary and income credits",
+        "value": 889437.6,
+        "unit": "INR",
+        "group": "income"
+      },
+      {
+        "fact_id": "total_credit",
+        "label": "Total account credits",
+        "value": 889437.6,
+        "unit": "INR",
+        "group": "cash_flow"
+      },
+      {
+        "fact_id": "total_debit",
+        "label": "Total account debits",
+        "value": 688241.24,
+        "unit": "INR",
+        "group": "cash_flow"
+      },
+      {
+        "fact_id": "net_cash_flow",
+        "label": "Net cash flow",
+        "value": 201196.36,
+        "unit": "INR",
+        "group": "cash_flow"
+      },
+      {
+        "fact_id": "surplus_rate",
+        "label": "Cash flow surplus rate",
+        "value": 22.62,
+        "unit": "PERCENT",
+        "group": "cash_flow"
+      }
+    ],
+    "suggested_actions": [
+      "Track monthly credits and debits regularly."
+    ],
+    "traces": [],
+    "reported_total_tokens": 0,
+    "limitations": [
+      "Based on supplied transaction data.",
+      "Account debits are not necessarily consumption expenses.",
+      "External model usage may be incomplete.",
+      "Not a substitute for professional financial advice."
+    ]
+  },
+  "ANOMALY_ANALYSIS": {
+    "status": "SUCCESS",
+    "response_source": "DETERMINISTIC",
+    "provider": null,
+    "model": null,
+    "external_processing_allowed": false,
+    "insight_type": "ANOMALY_ANALYSIS",
+    "answer": "Debits evaluated in the latest three observed months: 103\nUnusual debits recommended for review: 3\nTotal amount of flagged debits: INR 11,959.85\nPercentage of evaluated debits flagged: 2.91%\nHistorical debits used to fit detector: 856\n\nAnomaly flags are review recommendations, not evidence of confirmed fraud.",
+    "supporting_facts": [
+      {
+        "fact_id": "anomaly_reviewed_count",
+        "label": "Debits evaluated in the latest three observed months",
+        "value": 103.0,
+        "unit": "COUNT",
+        "group": "anomaly"
+      },
+      {
+        "fact_id": "anomaly_flagged_count",
+        "label": "Unusual debits recommended for review",
+        "value": 3.0,
+        "unit": "COUNT",
+        "group": "anomaly"
+      },
+      {
+        "fact_id": "anomaly_flagged_amount",
+        "label": "Total amount of flagged debits",
+        "value": 11959.85,
+        "unit": "INR",
+        "group": "anomaly"
+      },
+      {
+        "fact_id": "anomaly_flagged_rate",
+        "label": "Percentage of evaluated debits flagged",
+        "value": 2.912621359223301,
+        "unit": "PERCENT",
+        "group": "anomaly"
+      },
+      {
+        "fact_id": "anomaly_historical_count",
+        "label": "Historical debits used to fit detector",
+        "value": 856.0,
+        "unit": "COUNT",
+        "group": "anomaly"
+      }
+    ],
+    "suggested_actions": [
+      "Review your major debit categories."
+    ],
+    "traces": [],
+    "reported_total_tokens": 0,
+    "limitations": [
+      "Based on supplied transaction data.",
+      "Account debits are not necessarily consumption expenses.",
+      "External model usage may be incomplete.",
+      "Not a substitute for professional financial advice."
+    ]
+  },
+  "RECURRING_ANALYSIS": {
+    "status": "SUCCESS",
+    "response_source": "DETERMINISTIC",
+    "provider": null,
+    "model": null,
+    "external_processing_allowed": false,
+    "insight_type": "RECURRING_ANALYSIS",
+    "answer": "Detected historical monthly debit patterns: 4\nMonthly debit patterns not overdue at statement end: 4\nDetected historical monthly credit patterns: 1\nActive fixed-amount debit patterns: 3\nActive variable-amount debit patterns: 1\nEstimated typical monthly recurring debits: INR 10,402.74\nTypical monthly fixed recurring debits: INR 8,602.00\nTypical monthly variable recurring debits: INR 1,800.74\n\nRecurring patterns are historical estimates, not guaranteed future payments.",
+    "supporting_facts": [
+      {
+        "fact_id": "recurring_debit_patterns",
+        "label": "Detected historical monthly debit patterns",
+        "value": 4.0,
+        "unit": "COUNT",
+        "group": "recurring"
+      },
+      {
+        "fact_id": "recurring_active_patterns",
+        "label": "Monthly debit patterns not overdue at statement end",
+        "value": 4.0,
+        "unit": "COUNT",
+        "group": "recurring"
+      },
+      {
+        "fact_id": "recurring_credit_patterns",
+        "label": "Detected historical monthly credit patterns",
+        "value": 1.0,
+        "unit": "COUNT",
+        "group": "recurring"
+      },
+      {
+        "fact_id": "recurring_fixed_patterns",
+        "label": "Active fixed-amount debit patterns",
+        "value": 3.0,
+        "unit": "COUNT",
+        "group": "recurring"
+      },
+      {
+        "fact_id": "recurring_variable_patterns",
+        "label": "Active variable-amount debit patterns",
+        "value": 1.0,
+        "unit": "COUNT",
+        "group": "recurring"
+      },
+      {
+        "fact_id": "recurring_monthly_debits",
+        "label": "Estimated typical monthly recurring debits",
+        "value": 10402.74,
+        "unit": "INR",
+        "group": "recurring"
+      },
+      {
+        "fact_id": "recurring_fixed_amount",
+        "label": "Typical monthly fixed recurring debits",
+        "value": 8602.0,
+        "unit": "INR",
+        "group": "recurring"
+      },
+      {
+        "fact_id": "recurring_variable_amount",
+        "label": "Typical monthly variable recurring debits",
+        "value": 1800.74,
+        "unit": "INR",
+        "group": "recurring"
+      }
+    ],
+    "suggested_actions": [
+      "Review recurring payments for unnecessary charges."
+    ],
+    "traces": [],
+    "reported_total_tokens": 0,
+    "limitations": [
+      "Based on supplied transaction data.",
+      "Account debits are not necessarily consumption expenses.",
+      "External model usage may be incomplete.",
+      "Not a substitute for professional financial advice."
+    ]
+  },
+  "FORECAST_ANALYSIS": {
+    "status": "SUCCESS",
+    "response_source": "DETERMINISTIC",
+    "provider": null,
+    "model": null,
+    "external_processing_allowed": false,
+    "insight_type": "FORECAST_ANALYSIS",
+    "answer": "Estimated total debits for 2026-12: INR 47,043.63\nEstimated total debits for 2027-01: INR 27,504.55\nEstimated total debits for 2027-02: INR 31,290.83\nEstimated total debits over three forecast months: INR 105,839.01\nHistorical one-month-ahead mean absolute error: INR 5,511.13\nHistorical months available: 24\n\nThree-month debit forecasts assume complete monthly statements. Historical one-step MAE is not a prediction interval.",
+    "supporting_facts": [
+      {
+        "fact_id": "forecast_month_1",
+        "label": "Estimated total debits for 2026-12",
+        "value": 47043.63,
+        "unit": "INR",
+        "group": "forecast"
+      },
+      {
+        "fact_id": "forecast_month_2",
+        "label": "Estimated total debits for 2027-01",
+        "value": 27504.55,
+        "unit": "INR",
+        "group": "forecast"
+      },
+      {
+        "fact_id": "forecast_month_3",
+        "label": "Estimated total debits for 2027-02",
+        "value": 31290.83,
+        "unit": "INR",
+        "group": "forecast"
+      },
+      {
+        "fact_id": "forecast_total",
+        "label": "Estimated total debits over three forecast months",
+        "value": 105839.01,
+        "unit": "INR",
+        "group": "forecast"
+      },
+      {
+        "fact_id": "forecast_holdout_mae",
+        "label": "Historical one-month-ahead mean absolute error",
+        "value": 5511.13,
+        "unit": "INR",
+        "group": "forecast"
+      },
+      {
+        "fact_id": "forecast_history_months",
+        "label": "Historical months available",
+        "value": 24.0,
+        "unit": "COUNT",
+        "group": "forecast"
+      }
+    ],
+    "suggested_actions": [
+      "Consider creating a monthly budget."
+    ],
+    "traces": [],
+    "reported_total_tokens": 0,
+    "limitations": [
+      "Based on supplied transaction data.",
+      "Account debits are not necessarily consumption expenses.",
+      "External model usage may be incomplete.",
+      "Not a substitute for professional financial advice."
+    ]
+  }
+}

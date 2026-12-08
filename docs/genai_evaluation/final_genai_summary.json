@@ -1,0 +1,66 @@
+{
+  "project": "FinSense AI 2.0",
+  "module": "Grounded Generative AI",
+  "model_version": "2.0.0",
+  "automated_tests": {
+    "tests": 45,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "passed": 45
+  },
+  "supported_financial_intents": [
+    "SUMMARY",
+    "CASH_FLOW",
+    "CATEGORY_ANALYSIS",
+    "MONTHLY_ANALYSIS",
+    "INCOME_ANALYSIS",
+    "ANOMALY_ANALYSIS",
+    "RECURRING_ANALYSIS",
+    "FORECAST_ANALYSIS"
+  ],
+  "configured_providers": [
+    "groq",
+    "openrouter"
+  ],
+  "security_features": [
+    "Input screening",
+    "External processing consent",
+    "Aggregate financial context",
+    "Structured output validation",
+    "Financial fact verification",
+    "Bounded schema retries",
+    "Provider fallback",
+    "Persistent token accounting",
+    "Atomic token budget reservations",
+    "Deterministic fallback"
+  ],
+  "limitations": [
+    "Financial evaluation uses synthetic data.",
+    "Anomaly flags do not establish fraud.",
+    "Forecasts are estimates of total debits.",
+    "Intent detection is keyword-based.",
+    "Token reservations are not guaranteed USD limits.",
+    "Provider usage reporting may be incomplete."
+  ],
+  "live_advanced_evaluation": {
+    "ANOMALY_ANALYSIS": {
+      "status": "SUCCESS",
+      "source": "GENAI_GROUNDED",
+      "provider": "groq",
+      "reported_tokens": 1064
+    },
+    "RECURRING_ANALYSIS": {
+      "status": "SUCCESS",
+      "source": "GENAI_GROUNDED",
+      "provider": "groq",
+      "reported_tokens": 1212
+    },
+    "FORECAST_ANALYSIS": {
+      "status": "SUCCESS",
+      "source": "GENAI_GROUNDED",
+      "provider": "groq",
+      "reported_tokens": 1100
+    }
+  }
+}

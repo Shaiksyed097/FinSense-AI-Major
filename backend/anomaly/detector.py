@@ -1,4 +1,4 @@
-﻿"""Account-specific financial anomaly detection."""
+"""Account-specific financial anomaly detection."""
 
 import numpy as np
 import pandas as pd
@@ -59,7 +59,7 @@ class FinancialAnomalyDetector:
             "amount_ratio": df["amount"] / medians,
             "merchant_frequency": merchant_frequency,
             "day_of_month": df["transaction_date"].dt.day,
-            "day_of_week": df["transaction_date"].dt.dayofweek,
+            "day_of_week": df["transaction_date"].dt.day_of_week,
         }, index=df.index)
 
     def fit(self, transactions):

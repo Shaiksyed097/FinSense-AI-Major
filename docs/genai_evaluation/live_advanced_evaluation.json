@@ -1,0 +1,300 @@
+{
+  "ANOMALY_ANALYSIS": {
+    "status": "SUCCESS",
+    "response_source": "GENAI_GROUNDED",
+    "provider": "groq",
+    "model": "openai/gpt-oss-20b",
+    "external_processing_allowed": true,
+    "insight_type": "ANOMALY_ANALYSIS",
+    "answer": "Debits evaluated in the latest three observed months: 103\nUnusual debits recommended for review: 3\nTotal amount of flagged debits: INR 11,959.85\nPercentage of evaluated debits flagged: 2.91%\nHistorical debits used to fit detector: 856\n\nAnomaly flags are review recommendations, not evidence of confirmed fraud.",
+    "supporting_facts": [
+      {
+        "fact_id": "anomaly_reviewed_count",
+        "label": "Debits evaluated in the latest three observed months",
+        "value": 103.0,
+        "unit": "COUNT",
+        "group": "anomaly"
+      },
+      {
+        "fact_id": "anomaly_flagged_count",
+        "label": "Unusual debits recommended for review",
+        "value": 3.0,
+        "unit": "COUNT",
+        "group": "anomaly"
+      },
+      {
+        "fact_id": "anomaly_flagged_amount",
+        "label": "Total amount of flagged debits",
+        "value": 11959.85,
+        "unit": "INR",
+        "group": "anomaly"
+      },
+      {
+        "fact_id": "anomaly_flagged_rate",
+        "label": "Percentage of evaluated debits flagged",
+        "value": 2.912621359223301,
+        "unit": "PERCENT",
+        "group": "anomaly"
+      },
+      {
+        "fact_id": "anomaly_historical_count",
+        "label": "Historical debits used to fit detector",
+        "value": 856.0,
+        "unit": "COUNT",
+        "group": "anomaly"
+      }
+    ],
+    "suggested_actions": [
+      "Review your major debit categories.",
+      "Review recurring payments for unnecessary charges.",
+      "Track monthly credits and debits regularly."
+    ],
+    "traces": [
+      {
+        "provider": "groq",
+        "model": "openai/gpt-oss-20b",
+        "attempt": 1,
+        "latency_seconds": 2.585,
+        "input_tokens": 701,
+        "output_tokens": 363,
+        "total_tokens": 1064,
+        "status": "SUCCESS"
+      }
+    ],
+    "reported_total_tokens": 1064,
+    "limitations": [
+      "Based on supplied transaction data.",
+      "Account debits are not necessarily consumption expenses.",
+      "External model usage may be incomplete.",
+      "Not a substitute for professional financial advice."
+    ],
+    "request_id": "960e2520-0d89-4277-bcd3-4a1b449ca6e4",
+    "daily_usage": {
+      "date_utc": "2026-12-08",
+      "user_id": "synthetic-evaluation-user",
+      "attempts": 1,
+      "input_tokens": 701,
+      "output_tokens": 363,
+      "total_tokens": 1064,
+      "successful_attempts": 0,
+      "unknown_usage_attempts": 0
+    },
+    "budget": {
+      "enabled": true,
+      "user": {
+        "date_utc": "2026-12-08",
+        "limit": 100000,
+        "charged_tokens": 1064,
+        "remaining_tokens": 98936
+      }
+    }
+  },
+  "RECURRING_ANALYSIS": {
+    "status": "SUCCESS",
+    "response_source": "GENAI_GROUNDED",
+    "provider": "groq",
+    "model": "openai/gpt-oss-20b",
+    "external_processing_allowed": true,
+    "insight_type": "RECURRING_ANALYSIS",
+    "answer": "Detected historical monthly debit patterns: 4\nMonthly debit patterns not overdue at statement end: 4\nDetected historical monthly credit patterns: 1\nActive fixed-amount debit patterns: 3\nActive variable-amount debit patterns: 1\nEstimated typical monthly recurring debits: INR 10,402.74\nTypical monthly fixed recurring debits: INR 8,602.00\nTypical monthly variable recurring debits: INR 1,800.74\n\nRecurring patterns are historical estimates, not guaranteed future payments.",
+    "supporting_facts": [
+      {
+        "fact_id": "recurring_debit_patterns",
+        "label": "Detected historical monthly debit patterns",
+        "value": 4.0,
+        "unit": "COUNT",
+        "group": "recurring"
+      },
+      {
+        "fact_id": "recurring_active_patterns",
+        "label": "Monthly debit patterns not overdue at statement end",
+        "value": 4.0,
+        "unit": "COUNT",
+        "group": "recurring"
+      },
+      {
+        "fact_id": "recurring_credit_patterns",
+        "label": "Detected historical monthly credit patterns",
+        "value": 1.0,
+        "unit": "COUNT",
+        "group": "recurring"
+      },
+      {
+        "fact_id": "recurring_fixed_patterns",
+        "label": "Active fixed-amount debit patterns",
+        "value": 3.0,
+        "unit": "COUNT",
+        "group": "recurring"
+      },
+      {
+        "fact_id": "recurring_variable_patterns",
+        "label": "Active variable-amount debit patterns",
+        "value": 1.0,
+        "unit": "COUNT",
+        "group": "recurring"
+      },
+      {
+        "fact_id": "recurring_monthly_debits",
+        "label": "Estimated typical monthly recurring debits",
+        "value": 10402.74,
+        "unit": "INR",
+        "group": "recurring"
+      },
+      {
+        "fact_id": "recurring_fixed_amount",
+        "label": "Typical monthly fixed recurring debits",
+        "value": 8602.0,
+        "unit": "INR",
+        "group": "recurring"
+      },
+      {
+        "fact_id": "recurring_variable_amount",
+        "label": "Typical monthly variable recurring debits",
+        "value": 1800.74,
+        "unit": "INR",
+        "group": "recurring"
+      }
+    ],
+    "suggested_actions": [
+      "Track monthly credits and debits regularly.",
+      "Review recurring payments for unnecessary charges.",
+      "Consider creating a monthly budget."
+    ],
+    "traces": [
+      {
+        "provider": "groq",
+        "model": "openai/gpt-oss-20b",
+        "attempt": 1,
+        "latency_seconds": 1.526,
+        "input_tokens": 799,
+        "output_tokens": 413,
+        "total_tokens": 1212,
+        "status": "SUCCESS"
+      }
+    ],
+    "reported_total_tokens": 1212,
+    "limitations": [
+      "Based on supplied transaction data.",
+      "Account debits are not necessarily consumption expenses.",
+      "External model usage may be incomplete.",
+      "Not a substitute for professional financial advice."
+    ],
+    "request_id": "24c657de-7aeb-492b-afd3-dd84c6f30d18",
+    "daily_usage": {
+      "date_utc": "2026-12-08",
+      "user_id": "synthetic-evaluation-user",
+      "attempts": 2,
+      "input_tokens": 1500,
+      "output_tokens": 776,
+      "total_tokens": 2276,
+      "successful_attempts": 0,
+      "unknown_usage_attempts": 0
+    },
+    "budget": {
+      "enabled": true,
+      "user": {
+        "date_utc": "2026-12-08",
+        "limit": 100000,
+        "charged_tokens": 2276,
+        "remaining_tokens": 97724
+      }
+    }
+  },
+  "FORECAST_ANALYSIS": {
+    "status": "SUCCESS",
+    "response_source": "GENAI_GROUNDED",
+    "provider": "groq",
+    "model": "openai/gpt-oss-20b",
+    "external_processing_allowed": true,
+    "insight_type": "FORECAST_ANALYSIS",
+    "answer": "Estimated total debits for 2026-12: INR 47,043.63\nEstimated total debits for 2027-01: INR 27,504.55\nEstimated total debits for 2027-02: INR 31,290.83\nEstimated total debits over three forecast months: INR 105,839.01\nHistorical one-month-ahead mean absolute error: INR 5,511.13\nHistorical months available: 24\n\nThree-month debit forecasts assume complete monthly statements. Historical one-step MAE is not a prediction interval.",
+    "supporting_facts": [
+      {
+        "fact_id": "forecast_month_1",
+        "label": "Estimated total debits for 2026-12",
+        "value": 47043.63,
+        "unit": "INR",
+        "group": "forecast"
+      },
+      {
+        "fact_id": "forecast_month_2",
+        "label": "Estimated total debits for 2027-01",
+        "value": 27504.55,
+        "unit": "INR",
+        "group": "forecast"
+      },
+      {
+        "fact_id": "forecast_month_3",
+        "label": "Estimated total debits for 2027-02",
+        "value": 31290.83,
+        "unit": "INR",
+        "group": "forecast"
+      },
+      {
+        "fact_id": "forecast_total",
+        "label": "Estimated total debits over three forecast months",
+        "value": 105839.01,
+        "unit": "INR",
+        "group": "forecast"
+      },
+      {
+        "fact_id": "forecast_holdout_mae",
+        "label": "Historical one-month-ahead mean absolute error",
+        "value": 5511.13,
+        "unit": "INR",
+        "group": "forecast"
+      },
+      {
+        "fact_id": "forecast_history_months",
+        "label": "Historical months available",
+        "value": 24.0,
+        "unit": "COUNT",
+        "group": "forecast"
+      }
+    ],
+    "suggested_actions": [
+      "Track monthly credits and debits regularly.",
+      "Review your major debit categories.",
+      "Consider creating a monthly budget."
+    ],
+    "traces": [
+      {
+        "provider": "groq",
+        "model": "openai/gpt-oss-20b",
+        "attempt": 1,
+        "latency_seconds": 1.568,
+        "input_tokens": 719,
+        "output_tokens": 381,
+        "total_tokens": 1100,
+        "status": "SUCCESS"
+      }
+    ],
+    "reported_total_tokens": 1100,
+    "limitations": [
+      "Based on supplied transaction data.",
+      "Account debits are not necessarily consumption expenses.",
+      "External model usage may be incomplete.",
+      "Not a substitute for professional financial advice."
+    ],
+    "request_id": "61bd230b-58ad-4b2a-8492-8514b24dcdae",
+    "daily_usage": {
+      "date_utc": "2026-12-08",
+      "user_id": "synthetic-evaluation-user",
+      "attempts": 3,
+      "input_tokens": 2219,
+      "output_tokens": 1157,
+      "total_tokens": 3376,
+      "successful_attempts": 0,
+      "unknown_usage_attempts": 0
+    },
+    "budget": {
+      "enabled": true,
+      "user": {
+        "date_utc": "2026-12-08",
+        "limit": 100000,
+        "charged_tokens": 3376,
+        "remaining_tokens": 96624
+      }
+    }
+  }
+}
