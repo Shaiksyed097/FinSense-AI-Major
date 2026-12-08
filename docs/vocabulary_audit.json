@@ -1,0 +1,256 @@
+{
+  "statistics": {
+    "version": "2.0.0",
+    "merchant_profiles": 605,
+    "merchant_groups": 575,
+    "unique_aliases": 2569,
+    "categories": 20,
+    "subcategories": 98,
+    "context_entries": 3076,
+    "unique_context_phrases": 3052,
+    "context_families": 769,
+    "fictional_profiles": 512,
+    "non_fictional_profiles": 93,
+    "debit_profiles": 513,
+    "credit_profiles": 92,
+    "multi_category_groups": 7,
+    "ambiguous_merchant_aliases": 9
+  },
+  "category_distribution": [
+    {
+      "category": "Food & Dining",
+      "profiles": 26,
+      "merchant_groups": 26,
+      "debit_profiles": 26,
+      "credit_profiles": 0,
+      "covered_subcategories": 4,
+      "required_subcategories": 4
+    },
+    {
+      "category": "Travel & Transport",
+      "profiles": 37,
+      "merchant_groups": 37,
+      "debit_profiles": 37,
+      "credit_profiles": 0,
+      "covered_subcategories": 6,
+      "required_subcategories": 6
+    },
+    {
+      "category": "EMI & Loans",
+      "profiles": 30,
+      "merchant_groups": 30,
+      "debit_profiles": 30,
+      "credit_profiles": 0,
+      "covered_subcategories": 5,
+      "required_subcategories": 5
+    },
+    {
+      "category": "Investment",
+      "profiles": 42,
+      "merchant_groups": 39,
+      "debit_profiles": 36,
+      "credit_profiles": 6,
+      "covered_subcategories": 7,
+      "required_subcategories": 7
+    },
+    {
+      "category": "Shopping",
+      "profiles": 30,
+      "merchant_groups": 30,
+      "debit_profiles": 30,
+      "credit_profiles": 0,
+      "covered_subcategories": 5,
+      "required_subcategories": 5
+    },
+    {
+      "category": "Groceries",
+      "profiles": 32,
+      "merchant_groups": 32,
+      "debit_profiles": 32,
+      "credit_profiles": 0,
+      "covered_subcategories": 5,
+      "required_subcategories": 5
+    },
+    {
+      "category": "Healthcare",
+      "profiles": 30,
+      "merchant_groups": 29,
+      "debit_profiles": 30,
+      "credit_profiles": 0,
+      "covered_subcategories": 5,
+      "required_subcategories": 5
+    },
+    {
+      "category": "Education",
+      "profiles": 31,
+      "merchant_groups": 31,
+      "debit_profiles": 31,
+      "credit_profiles": 0,
+      "covered_subcategories": 5,
+      "required_subcategories": 5
+    },
+    {
+      "category": "Entertainment",
+      "profiles": 31,
+      "merchant_groups": 30,
+      "debit_profiles": 31,
+      "credit_profiles": 0,
+      "covered_subcategories": 5,
+      "required_subcategories": 5
+    },
+    {
+      "category": "Utilities",
+      "profiles": 31,
+      "merchant_groups": 31,
+      "debit_profiles": 31,
+      "credit_profiles": 0,
+      "covered_subcategories": 5,
+      "required_subcategories": 5
+    },
+    {
+      "category": "Rent & Housing",
+      "profiles": 30,
+      "merchant_groups": 30,
+      "debit_profiles": 24,
+      "credit_profiles": 6,
+      "covered_subcategories": 5,
+      "required_subcategories": 5
+    },
+    {
+      "category": "Salary & Income",
+      "profiles": 37,
+      "merchant_groups": 36,
+      "debit_profiles": 0,
+      "credit_profiles": 37,
+      "covered_subcategories": 6,
+      "required_subcategories": 6
+    },
+    {
+      "category": "Insurance",
+      "profiles": 30,
+      "merchant_groups": 29,
+      "debit_profiles": 24,
+      "credit_profiles": 6,
+      "covered_subcategories": 5,
+      "required_subcategories": 5
+    },
+    {
+      "category": "Subscriptions",
+      "profiles": 31,
+      "merchant_groups": 31,
+      "debit_profiles": 31,
+      "credit_profiles": 0,
+      "covered_subcategories": 5,
+      "required_subcategories": 5
+    },
+    {
+      "category": "Fuel",
+      "profiles": 25,
+      "merchant_groups": 25,
+      "debit_profiles": 25,
+      "credit_profiles": 0,
+      "covered_subcategories": 4,
+      "required_subcategories": 4
+    },
+    {
+      "category": "Personal Care",
+      "profiles": 30,
+      "merchant_groups": 30,
+      "debit_profiles": 30,
+      "credit_profiles": 0,
+      "covered_subcategories": 5,
+      "required_subcategories": 5
+    },
+    {
+      "category": "Transfers",
+      "profiles": 28,
+      "merchant_groups": 24,
+      "debit_profiles": 16,
+      "credit_profiles": 12,
+      "covered_subcategories": 4,
+      "required_subcategories": 4
+    },
+    {
+      "category": "Cash Withdrawal",
+      "profiles": 19,
+      "merchant_groups": 18,
+      "debit_profiles": 19,
+      "credit_profiles": 0,
+      "covered_subcategories": 3,
+      "required_subcategories": 3
+    },
+    {
+      "category": "Refunds",
+      "profiles": 25,
+      "merchant_groups": 25,
+      "debit_profiles": 0,
+      "credit_profiles": 25,
+      "covered_subcategories": 4,
+      "required_subcategories": 4
+    },
+    {
+      "category": "Bank Charges",
+      "profiles": 30,
+      "merchant_groups": 28,
+      "debit_profiles": 30,
+      "credit_profiles": 0,
+      "covered_subcategories": 5,
+      "required_subcategories": 5
+    }
+  ],
+  "context_compatibility": {
+    "profiles_checked": 605,
+    "minimum_compatible_contexts": 12,
+    "maximum_compatible_contexts": 36,
+    "average_compatible_contexts": 27.18,
+    "profiles_without_contexts": 0
+  },
+  "multi_category_merchants": {
+    "swiggy": [
+      "Food & Dining",
+      "Groceries",
+      "Refunds"
+    ],
+    "hdfc_bank": [
+      "Bank Charges",
+      "Cash Withdrawal",
+      "EMI & Loans",
+      "Salary & Income"
+    ],
+    "state_bank_of_india": [
+      "Bank Charges",
+      "Cash Withdrawal",
+      "EMI & Loans",
+      "Investment"
+    ],
+    "amazon": [
+      "Refunds",
+      "Shopping",
+      "Subscriptions",
+      "Utilities"
+    ],
+    "flipkart": [
+      "Refunds",
+      "Shopping"
+    ],
+    "indian_oil": [
+      "Fuel",
+      "Utilities"
+    ],
+    "icici_bank": [
+      "Bank Charges",
+      "Cash Withdrawal",
+      "EMI & Loans",
+      "Refunds"
+    ]
+  },
+  "warnings": [],
+  "limitations": [
+    "Merchant amount ranges are synthetic assumptions.",
+    "Fictional merchants are generated programmatically.",
+    "Context variants are not independent examples.",
+    "Context filtering uses heuristic rules.",
+    "Synthetic vocabulary does not establish real-world accuracy."
+  ],
+  "integration_tests_passed": 14
+}
