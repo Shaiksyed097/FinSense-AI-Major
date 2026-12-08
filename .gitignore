@@ -1,4 +1,3 @@
-﻿@'
 # Python virtual environments
 .venv/
 venv/
@@ -48,4 +47,3 @@ Thumbs.db
 checkpoints/
 wandb/
 runs/
-'@ | Set-Content -Encoding ascii .gitignore
