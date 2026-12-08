@@ -1,5 +1,51 @@
-﻿@"
+﻿@'
+# Python virtual environments
 .venv/
+venv/
+env/
+
+# Python cache
 __pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter notebooks
+.ipynb_checkpoints/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+secrets.toml
+*.pem
+*.key
+
+# Logs and temporary files
+*.log
+*.tmp
 results/
-"@ | Out-File -Encoding utf8 .gitignore
+logs/
+temp/
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Private financial data
+data/private/
+uploads/
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Training checkpoints
+checkpoints/
+wandb/
+runs/
+'@ | Set-Content -Encoding ascii .gitignore
