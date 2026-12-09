@@ -128,9 +128,17 @@ class UsageStore:
                 COALESCE(SUM(total_tokens), 0)
                     AS total_tokens,
                 COALESCE(SUM(
-                    CASE WHEN status = 'SUCCESS'
+                    CASE WHEN status IN ('SUCCESS', 'RESPONSE_RECEIVED')
                     THEN 1 ELSE 0 END
                 ), 0) AS successful_attempts,
+                COALESCE(SUM(
+                    CASE WHEN status IN ('SUCCESS', 'RESPONSE_RECEIVED')
+                    THEN 1 ELSE 0 END
+                ), 0) AS provider_response_attempts,
+                COALESCE(SUM(
+                    CASE WHEN status = 'PROVIDER_FAILED'
+                    THEN 1 ELSE 0 END
+                ), 0) AS failed_provider_attempts,
                 COALESCE(SUM(
                     CASE WHEN total_tokens IS NULL
                     THEN 1 ELSE 0 END

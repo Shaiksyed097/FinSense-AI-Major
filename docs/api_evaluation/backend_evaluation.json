@@ -1,0 +1,146 @@
+{
+  "project": "FinSense AI 2.0",
+  "version": "2.0.0",
+  "generated_at": "2026-12-08T17:53:33.271518+00:00",
+  "api_endpoint_count": 28,
+  "automated_tests": {
+    "total": 127,
+    "passed": 127,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "historical_live_http_checks_passed": 72,
+  "live_genai_integration_verified": true,
+  "statement_formats": [
+    "CSV",
+    "XLSX",
+    "PDF"
+  ],
+  "classification_modes": [
+    "svm",
+    "distilbert",
+    "hybrid"
+  ],
+  "classification_categories": 20,
+  "authentication": "JWT",
+  "password_hashing": "Argon2id",
+  "database": "SQLite",
+  "orm": "SQLAlchemy",
+  "migration_engine": "Alembic",
+  "evaluation_data": "Synthetic",
+  "endpoints": [
+    {
+      "method": "GET",
+      "path": "/api/v1/health"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/categories"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/models"
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/auth/register"
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/auth/login"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/auth/me"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/accounts"
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/accounts"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/accounts/{account_id}"
+    },
+    {
+      "method": "PATCH",
+      "path": "/api/v1/accounts/{account_id}/deactivate"
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/nlp/preprocess"
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/nlp/predict"
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/nlp/explain"
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/accounts/{account_id}/statements"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/accounts/{account_id}/statements"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/accounts/{account_id}/transactions"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/transactions/{transaction_id}"
+    },
+    {
+      "method": "PATCH",
+      "path": "/api/v1/transactions/{transaction_id}/review"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/transactions/{transaction_id}/reviews"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/accounts/{account_id}/analytics/summary"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/accounts/{account_id}/analytics/anomalies"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/accounts/{account_id}/analytics/recurring"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/accounts/{account_id}/analytics/forecast"
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/accounts/{account_id}/assistant"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/assistant/usage"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/admin/usage"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/admin/budget"
+    },
+    {
+      "method": "GET",
+      "path": "/"
+    }
+  ]
+}
