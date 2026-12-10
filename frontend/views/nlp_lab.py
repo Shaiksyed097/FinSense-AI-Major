@@ -124,7 +124,7 @@ def render_top_predictions(predictions):
         y="category",
         orientation="h",
         text="confidence",
-        color_discrete_sequence=["#38BDF8"],
+        color_discrete_sequence=["#496A80"],
     )
 
     fig.update_traces(
@@ -144,7 +144,7 @@ def render_top_predictions(predictions):
     )
 
     fig.update_layout(
-        template="plotly_dark",
+        template="plotly_white",
         height=270,
         margin=dict(l=10, r=10, t=20, b=10),
     )
@@ -344,8 +344,8 @@ def render_explanation(result):
             color="effect",
             orientation="h",
             color_discrete_map={
-                "SUPPORTS_PREDICTION": "#38BDF8",
-                "SUPPORTS_ALTERNATIVE": "#F87171",
+                "SUPPORTS_PREDICTION": "#496A80",
+                "SUPPORTS_ALTERNATIVE": "#B85C5C",
             },
         )
 
@@ -360,11 +360,11 @@ def render_explanation(result):
 
         fig.add_vline(
             x=0,
-            line_color="#94A3B8",
+            line_color="#87928B",
         )
 
         fig.update_layout(
-            template="plotly_dark",
+            template="plotly_white",
             height=max(320, len(features) * 30 + 100),
             legend_title_text="Feature effect",
         )
@@ -481,7 +481,7 @@ def render_comparison(results):
         )
 
         fig.update_layout(
-            template="plotly_dark",
+            template="plotly_white",
             showlegend=False,
             height=350,
         )

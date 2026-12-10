@@ -1,4 +1,4 @@
-﻿"""End-to-end REST API integration tests."""
+"""End-to-end REST API integration tests."""
 
 from pathlib import Path
 from uuid import uuid4
@@ -886,3 +886,64 @@ def test_admin_access_granted(api, endpoint):
     assert response.status_code == 200
 
     assert response.json()["scope"] == "GLOBAL"
+
+
+def test_registration_rate_limit(api, monkeypatch):
+
+    from backend.auth import rate_limiter
+
+    monkeypatch.setattr(
+        rate_limiter,
+        "registration_limiter",
+        rate_limiter.SlidingWindowLimiter(limit=1),
+    )
+
+    client, _ = api
+
+    register(client)
+
+    response = client.post(
+        f"{BASE}/auth/register",
+        json={
+            "email": "rate-limit-test@example.com",
+            "full_name": "Rate Limit Test",
+            "password": PASSWORD,
+        },
+    )
+
+    assert response.status_code == 429
+    assert int(response.headers["Retry-After"]) >= 1
+
+
+def test_login_rate_limit(api, monkeypatch):
+
+    from backend.auth import rate_limiter
+
+    monkeypatch.setattr(
+        rate_limiter,
+        "login_limiter",
+        rate_limiter.SlidingWindowLimiter(limit=1),
+    )
+
+    client, _ = api
+    email = register(client)
+
+    payload = {
+        "email": email,
+        "password": PASSWORD,
+    }
+
+    first = client.post(
+        f"{BASE}/auth/login",
+        json=payload,
+    )
+
+    assert first.status_code == 200
+
+    second = client.post(
+        f"{BASE}/auth/login",
+        json=payload,
+    )
+
+    assert second.status_code == 429
+    assert int(second.headers["Retry-After"]) >= 1

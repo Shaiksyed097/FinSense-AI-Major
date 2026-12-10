@@ -64,19 +64,8 @@ def render_sidebar(user):
 
     with st.sidebar:
 
-        st.title("FinSense AI")
-
-        st.caption(f"Version {APP_VERSION}")
-
-        st.divider()
-
-        st.subheader(user["full_name"])
-
-        st.caption(user["email"])
-
-        st.caption(
-            f"Role: {user['role'].upper()}"
-        )
+        st.markdown("## FinSense AI")
+        st.caption("Personal finance workspace")
 
         st.divider()
 
@@ -99,9 +88,9 @@ def render_sidebar(user):
         ):
             logout()
 
-        st.caption(
-            "Intelligent Personal Finance"
-        )
+        st.markdown("**" + user["full_name"] + "**")
+        st.caption(user["email"])
+        st.caption(f"{user['role'].title()} | Version {APP_VERSION}")
 
     return page
 

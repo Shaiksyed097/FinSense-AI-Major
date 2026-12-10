@@ -17,7 +17,7 @@ def number(value):
 def show_chart(fig, height=350):
 
     fig.update_layout(
-        template="plotly_dark",
+        template="plotly_white",
         height=height,
         margin=dict(l=15, r=15, t=35, b=15),
     )
@@ -105,9 +105,9 @@ def render_usage_metrics(usage):
             hole=0.55,
             color="Status",
             color_discrete_map={
-                "Response Received": "#4ADE80",
-                "Provider Failed": "#F87171",
-                "Other Recorded Status": "#94A3B8",
+                "Response Received": "#426B54",
+                "Provider Failed": "#B85C5C",
+                "Other Recorded Status": "#87928B",
             },
         )
 
@@ -229,11 +229,11 @@ def render_budget_metrics(budget):
     )
 
     color = (
-        "#F87171"
+        "#B85C5C"
         if utilization >= 1
-        else "#FBBF24"
+        else "#A67C32"
         if utilization >= 0.8
-        else "#38BDF8"
+        else "#496A80"
     )
 
     fig = go.Figure(
@@ -260,17 +260,17 @@ def render_budget_metrics(budget):
                 "steps": [
                     {
                         "range": [0, 80],
-                        "color": "#173A35",
+                        "color": "#E5EEE8",
                     },
                     {
                         "range": [80, 100],
-                        "color": "#493B22",
+                        "color": "#F3EBDD",
                     },
                 ],
                 "threshold": {
                     "value": 100,
                     "line": {
-                        "color": "#F87171",
+                        "color": "#B85C5C",
                         "width": 4,
                     },
                 },
