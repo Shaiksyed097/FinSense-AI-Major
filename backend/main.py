@@ -60,6 +60,8 @@ def create_app():
         transactions,
     )
 
+    from backend.api.routers import spelling
+
     app.include_router(
         nlp.router,
         prefix="/api/v1",

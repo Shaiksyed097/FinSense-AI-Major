@@ -33,3 +33,5 @@ requests==2.34.2
 tokenizers==0.23.3
 safetensors==0.8.0
 huggingface-hub==2.6.0
+rapidfuzz==3.14.3
+pyspellchecker==0.8.3

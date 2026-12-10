@@ -734,6 +734,18 @@ def test_assistant_processing_consent(
 
     monkeypatch.setattr(APIClient, "assistant", assistant)
 
+    spelling = Mock(
+        side_effect=lambda text, **kwargs: {
+            "original_text": text,
+            "corrected_text": text,
+            "was_corrected": False,
+            "engine": "LOCAL_SPELLCHECK",
+            "status": "LOCAL_CORRECTION",
+        }
+    )
+
+    monkeypatch.setattr(APIClient, "spellcheck", spelling)
+
     app = open_workspace("AI Assistant")
 
     checkbox = app.checkbox(
@@ -751,6 +763,12 @@ def test_assistant_processing_consent(
     ).click().run()
 
     assert not app.exception
+
+    spelling.assert_called_once_with(
+        question,
+        mode="general",
+        allow_external=False,
+    )
 
     assistant.assert_called_once_with(
         account_id="test-account",

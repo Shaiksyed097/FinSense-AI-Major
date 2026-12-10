@@ -1,4 +1,4 @@
-﻿"""Unified financial transaction classification engine."""
+"""Unified financial transaction classification engine."""
 
 import json
 from functools import lru_cache
@@ -19,6 +19,7 @@ from backend.config.categories import CATEGORY_NAMES
 from backend.config.dataset_config import PROJECT_ROOT
 
 from backend.nlp.pipeline import process_transaction
+from backend.nlp.context_validator import evaluate_context
 
 
 ROOT = PROJECT_ROOT / "backend" / "artifacts" / "v2"
@@ -126,7 +127,7 @@ def summarize_prediction(probs):
     }
 
 
-def predict_transaction(raw_text, mode="svm"):
+def predict_transaction(raw_text, mode="svm", payment_note=None):
 
     if mode not in {"svm", "distilbert", "hybrid"}:
 
@@ -140,7 +141,11 @@ def predict_transaction(raw_text, mode="svm"):
 
         raise ValueError("Transaction text exceeds 2000 characters")
 
-    nlp = process_transaction(raw_text)
+    nlp = process_transaction(raw_text, payment_note=payment_note)
+
+    context = evaluate_context(nlp)
+
+    nlp["context_evidence"] = context
 
     text = nlp["normalized_text"]
 
@@ -216,7 +221,10 @@ def predict_transaction(raw_text, mode="svm"):
         "from", "towards", "pos", "ach", "nach",
     }
 
-    if not (set(text.split()) - generic_words):
+    if (
+        not (set(text.split()) - generic_words)
+        or not context["sufficient_context"]
+    ):
 
         reasons.append("INSUFFICIENT_CONTEXT")
 

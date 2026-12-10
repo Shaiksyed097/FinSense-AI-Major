@@ -176,7 +176,11 @@ def test_openapi_endpoint_count(api):
         }
     ]
 
-    assert len(operations) == 28
+    assert len(operations) == 29
+    assert any(
+        route.endswith("/nlp/spellcheck") and "post" in methods
+        for route, methods in schema["paths"].items()
+    )
 
 
 def test_system_health(api):

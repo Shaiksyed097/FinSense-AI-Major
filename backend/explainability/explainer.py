@@ -1,12 +1,12 @@
-﻿"""Faithful local explanations for calibrated Linear SVM."""
+"""Faithful local explanations for calibrated Linear SVM."""
 
 import numpy as np
 
 from backend.classification.predictor import load_classical
-from backend.nlp.normalizer import normalize_transaction
+from backend.nlp.pipeline import process_transaction
 
 
-def explain_transaction(text, top_k=10):
+def explain_transaction(text, top_k=10, payment_note=None):
 
     if not isinstance(text, str):
         raise TypeError("Transaction must be text")
@@ -17,7 +17,12 @@ def explain_transaction(text, top_k=10):
     if not 1 <= top_k <= 50:
         raise ValueError("top_k must be between 1 and 50")
 
-    normalized = normalize_transaction(text)
+    nlp = process_transaction(
+        text,
+        payment_note=payment_note,
+    )
+
+    normalized = nlp["normalized_text"]
 
     if not normalized:
         return {
@@ -126,6 +131,7 @@ def explain_transaction(text, top_k=10):
         "status": "EXPLANATION_AVAILABLE",
         "model": "calibrated_linear_svm",
         "normalized_text": normalized,
+        "nlp": nlp,
         "predicted_category": ID_TO_CATEGORY[predicted_id],
         "alternative_category": ID_TO_CATEGORY[alternative_id],
         "confidence": float(probabilities[predicted]),
