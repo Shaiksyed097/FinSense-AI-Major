@@ -145,12 +145,22 @@ class FinancialAnomalyDetector:
             if ratio >= 5:
                 reasons.append("UNUSUAL_AMOUNT")
 
-            if row["merchant"] not in self.merchant_frequency:
+            raw_merchant = row["merchant"]
+
+            merchant = (
+                None
+                if pd.isna(raw_merchant)
+                else str(raw_merchant).strip() or None
+            )
+
+            if merchant is None:
+                reasons.append("UNKNOWN_MERCHANT")
+            elif merchant not in self.merchant_frequency:
                 reasons.append("UNFAMILIAR_MERCHANT")
 
             results.append({
                 "transaction_id": row["transaction_id"],
-                "merchant": row["merchant"],
+                "merchant": merchant,
                 "category": row["category"],
                 "amount": float(row["amount"]),
                 "anomaly_score": float(scores[position]),

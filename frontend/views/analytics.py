@@ -36,7 +36,7 @@ def percentage(value):
 def show_chart(fig, height=380):
 
     fig.update_layout(
-        template="plotly_dark",
+        template="plotly_white",
         height=height,
         margin=dict(l=15, r=15, t=35, b=15),
     )
@@ -146,14 +146,14 @@ def render_summary(result):
             x=monthly["month"],
             y=monthly["credit"],
             name="Credits",
-            marker_color="#4ADE80",
+            marker_color="#426B54",
         ))
 
         fig.add_trace(go.Bar(
             x=monthly["month"],
             y=monthly["debit"],
             name="Debits",
-            marker_color="#F87171",
+            marker_color="#B85C5C",
         ))
 
         fig.add_trace(go.Scatter(
@@ -161,7 +161,7 @@ def render_summary(result):
             y=monthly["net_cash_flow"],
             name="Net cash flow",
             mode="lines+markers",
-            line=dict(color="#38BDF8", width=3),
+            line=dict(color="#496A80", width=3),
         ))
 
         fig.update_layout(
@@ -226,7 +226,7 @@ def render_summary(result):
             x="amount",
             y="category",
             orientation="h",
-            color_discrete_sequence=["#38BDF8"],
+            color_discrete_sequence=["#496A80"],
         )
 
         fig.update_yaxes(
@@ -459,8 +459,8 @@ def render_recurring(result):
             barmode="group",
             hover_data=["category", "payment_type"],
             color_discrete_map={
-                "DEBIT": "#F87171",
-                "CREDIT": "#4ADE80",
+                "DEBIT": "#B85C5C",
+                "CREDIT": "#426B54",
             },
         )
 
@@ -596,7 +596,7 @@ def render_forecast(result):
             x="month",
             y="predicted_debits",
             markers=True,
-            color_discrete_sequence=["#38BDF8"],
+            color_discrete_sequence=["#496A80"],
             labels={
                 "month": "Forecast month",
                 "predicted_debits": "Estimated debits (INR)",

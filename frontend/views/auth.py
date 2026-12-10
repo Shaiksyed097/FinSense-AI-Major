@@ -1,4 +1,4 @@
-﻿"""Login and registration interface for FinSense AI."""
+"""Login and registration interface for FinSense AI."""
 
 import streamlit as st
 
@@ -171,11 +171,7 @@ def render_registration():
 def render_auth():
 
     st.title("FinSense AI 2.0")
-
-    st.caption(
-        "Intelligent Personal Finance "
-        "& Transaction Analytics"
-    )
+    st.caption("Understand your finances. Make informed decisions.")
 
     notice = st.session_state.pop(
         "auth_notice", None
@@ -184,7 +180,7 @@ def render_auth():
     if notice:
         st.warning(notice)
 
-    _, center, _ = st.columns([1, 2, 1])
+    _, center, _ = st.columns([1, 1.4, 1])
 
     with center:
 
@@ -201,6 +197,5 @@ def render_auth():
                 render_registration()
 
         st.caption(
-            "JWT Authentication | Argon2id | "
-            "Account Isolation"
+            "Your personal financial workspace."
         )

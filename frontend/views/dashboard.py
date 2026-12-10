@@ -1,4 +1,4 @@
-﻿"""Account-specific financial overview dashboard."""
+"""Account-specific financial overview dashboard."""
 
 import pandas as pd
 import streamlit as st
@@ -121,13 +121,16 @@ def render_recent_transactions(client, account_id):
     )
 
 
+def navigate_to(page):
+    st.session_state["workspace_navigation"] = page
+
+
 def render_dashboard(client, user):
 
     st.title("Financial Dashboard")
-
     st.caption(
-        f"Welcome, {user['full_name']}. "
-        "Your intelligent financial workspace."
+        f"Welcome back, {user['full_name']}. "
+        "Here is your financial overview."
     )
 
     account_id = select_active_account(
@@ -142,14 +145,74 @@ def render_dashboard(client, user):
             "statement to activate your dashboard."
         )
 
-        render_system_readiness(client)
+        with st.container(border=True):
+            st.subheader("Get started")
+            st.caption(
+                "Create an account, import a statement "
+                "and explore your financial activity."
+            )
 
+            c1, c2, c3 = st.columns(3)
+
+            with c1:
+                st.markdown("**01. Create account**")
+                st.caption("Set up your financial workspace.")
+                st.button(
+                    "Create financial account",
+                    type="primary",
+                    width="stretch",
+                    on_click=navigate_to,
+                    args=("Accounts",),
+                )
+
+            with c2:
+                st.markdown("**02. Import statement**")
+                st.caption("CSV, Excel or PDF.")
+                st.button(
+                    "Open Statements",
+                    width="stretch",
+                    on_click=navigate_to,
+                    args=("Statements",),
+                )
+
+            with c3:
+                st.markdown("**03. Explore NLP**")
+                st.caption("Try the classification models.")
+                st.button(
+                    "Open NLP Lab",
+                    width="stretch",
+                    on_click=navigate_to,
+                    args=("NLP Lab",),
+                )
+
+        render_system_readiness(client)
         return
 
-    st.button(
-        "Refresh Dashboard",
-        key="refresh_financial_dashboard",
-    )
+    a, b, c = st.columns(3)
+
+    with a:
+        st.button(
+            "Import statement",
+            type="primary",
+            width="stretch",
+            on_click=navigate_to,
+            args=("Statements",),
+        )
+
+    with b:
+        st.button(
+            "View transactions",
+            width="stretch",
+            on_click=navigate_to,
+            args=("Transactions",),
+        )
+
+    with c:
+        st.button(
+            "Refresh Dashboard",
+            key="refresh_financial_dashboard",
+            width="stretch",
+        )
 
     try:
 
@@ -209,10 +272,25 @@ def render_dashboard(client, user):
                 "when sufficient history is available."
             )
 
-        st.info(
-            "Use the AI Assistant for grounded financial "
-            "insights. External AI processing is optional."
-        )
+        left, right = st.columns(2)
+
+        with left:
+            st.button(
+                "Explore analytics",
+                width="stretch",
+                on_click=navigate_to,
+                args=("Analytics",),
+            )
+
+        with right:
+            st.button(
+                "Ask AI Assistant",
+                width="stretch",
+                on_click=navigate_to,
+                args=("AI Assistant",),
+            )
+
+        st.caption("External AI processing is optional.")
 
     except APIError as error:
 

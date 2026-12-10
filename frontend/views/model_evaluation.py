@@ -53,7 +53,7 @@ def percent(value):
 def show_chart(fig, height=420):
 
     fig.update_layout(
-        template="plotly_dark",
+        template="plotly_white",
         height=height,
         margin=dict(l=15, r=15, t=35, b=15),
     )
@@ -552,8 +552,8 @@ def render_policy():
         hole=0.55,
         color="Decision",
         color_discrete_map={
-            "Accepted": "#4ADE80",
-            "Review Required": "#FBBF24",
+            "Accepted": "#426B54",
+            "Review Required": "#A67C32",
         },
     )
 

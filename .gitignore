@@ -62,3 +62,9 @@ data/processed/*.csv
 
 # Transformer training arguments
 /backend/artifacts/v2/distilbert/training_args.bin
+
+# Local browser testing evidence
+/docs/browser_evaluation/
+
+# Temporary source backups
+*.bak

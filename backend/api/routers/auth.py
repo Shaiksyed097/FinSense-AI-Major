@@ -1,8 +1,13 @@
-﻿"""Authentication REST endpoints."""
+"""Authentication REST endpoints."""
 
 from fastapi import APIRouter, Depends, status
 
 from sqlalchemy.orm import Session
+
+from backend.auth.rate_limiter import (
+    limit_login,
+    limit_registration,
+)
 
 from backend.database.session import get_db
 
@@ -33,6 +38,7 @@ router = APIRouter(
     "/register",
     response_model=UserResponse,
     status_code=status.HTTP_201_CREATED,
+    dependencies=[Depends(limit_registration)],
 )
 def register(
     request: RegisterRequest,
@@ -45,6 +51,7 @@ def register(
 @router.post(
     "/login",
     response_model=TokenResponse,
+    dependencies=[Depends(limit_login)],
 )
 def login(
     request: LoginRequest,
