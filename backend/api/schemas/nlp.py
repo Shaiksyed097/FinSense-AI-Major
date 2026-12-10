@@ -1,4 +1,4 @@
-﻿"""NLP inference and explainability request schemas."""
+"""NLP inference and explainability request schemas."""
 
 from typing import Literal
 
@@ -12,6 +12,12 @@ class NLPRequest(BaseModel):
     transaction_text: str = Field(
         min_length=1,
         max_length=2000,
+    )
+
+
+    payment_note: str | None = Field(
+        default=None,
+        max_length=500,
     )
 
 

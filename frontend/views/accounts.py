@@ -1,4 +1,4 @@
-﻿"""Financial account management view."""
+"""Financial account management view."""
 
 import pandas as pd
 import streamlit as st
@@ -40,6 +40,16 @@ def render_create_account(client):
 
             st.caption("Currency: INR")
 
+            allow_external = st.checkbox(
+                "Enable AI contextual autocorrection",
+                value=False,
+                help=(
+                    "Allows the entered account name to be "
+                    "sent to an external AI provider for "
+                    "spelling correction."
+                ),
+            )
+
             submitted = st.form_submit_button(
                 "Create Account",
                 type="primary",
@@ -51,6 +61,13 @@ def render_create_account(client):
 
         name = " ".join(name.split())
 
+        original_name = name
+
+        spelling = {
+            "was_corrected": False,
+            "corrected_text": name,
+        }
+
         if len(name) < 2:
 
             st.warning(
@@ -60,7 +77,19 @@ def render_create_account(client):
 
         try:
 
-            with st.spinner("Creating account..."):
+            with st.spinner("Checking spelling and creating account..."):
+
+                spelling = client.spellcheck(
+                    name,
+                    mode="financial",
+                    allow_external=allow_external,
+                )
+
+                name = spelling["corrected_text"]
+
+                if not 2 <= len(name) <= 120:
+                    st.warning("Invalid corrected account name.")
+                    return
 
                 account = client.create_account(
                     name=name,
@@ -72,7 +101,12 @@ def render_create_account(client):
             )
 
             st.session_state["account_notice"] = (
-                "Financial account created successfully."
+                (
+                    f"Account created successfully. "
+                    f"Spelling corrected: {original_name} -> {name}"
+                    if spelling["was_corrected"]
+                    else "Financial account created successfully."
+                )
             )
 
             st.rerun()

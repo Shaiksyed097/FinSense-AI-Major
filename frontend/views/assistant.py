@@ -450,9 +450,18 @@ def render_assistant(client):
 
                 started = time.perf_counter()
 
+                from frontend.components.autocorrect import autocorrect_input
+
+                corrected_question = autocorrect_input(
+                    client,
+                    question.strip(),
+                    mode="general",
+                    allow_external=False,
+                )
+
                 result = client.assistant(
                     account_id=account_id,
-                    question=question.strip(),
+                    question=corrected_question,
                     allow_external=allow_external,
                 )
 

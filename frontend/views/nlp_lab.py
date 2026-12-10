@@ -504,6 +504,12 @@ def render_comparison(results):
             st.json(result)
 
 
+
+def render_context_enhancements(nlp):
+
+    return
+
+
 def render_nlp_lab(client):
 
     st.title("NLP Lab")
@@ -547,6 +553,19 @@ def render_nlp_lab(client):
             max_chars=2000,
             height=120,
             key=f"nlp_text_{example}",
+        )
+
+        payment_note = st.text_area(
+            "Payment note (optional)",
+            max_chars=500,
+            height=100,
+            placeholder="Example: Swiggy food delivery",
+            help=(
+                "Enter the purpose of the payment. "
+                "Spelling corrections are applied automatically "
+                "during NLP analysis."
+            ),
+            key=f"nlp_note_{example}",
         )
 
         operation = st.radio(
@@ -593,11 +612,24 @@ def render_nlp_lab(client):
                 "Transformer inference may take longer."
             )
 
+        allow_spelling_ai = st.checkbox(
+            "Enable contextual AI spelling correction",
+            value=False,
+            help=(
+                "With your consent, the entered text is sent "
+                "to Groq for contextual spelling correction. "
+                "Do not enable this for confidential information."
+            ),
+            key="nlp_spelling_consent",
+        )
+
         signature = (
             text,
+            payment_note,
             operation,
             mode,
             top_k,
+            allow_spelling_ai,
         )
 
         if st.button(
@@ -621,6 +653,47 @@ def render_nlp_lab(client):
                 "Running NLP analysis..."
             ):
 
+                from frontend.components.autocorrect import autocorrect_input
+
+                original_text = text
+                original_note = payment_note
+
+                if allow_spelling_ai:
+
+                    if len(text) <= 500:
+
+                        text = autocorrect_input(
+                            client,
+                            text,
+                            mode="financial",
+                            allow_external=True,
+                        )
+
+                    else:
+
+                        st.warning(
+                            "External spelling correction supports "
+                            "up to 500 characters. Original text retained."
+                        )
+
+                    if payment_note:
+
+                        payment_note = autocorrect_input(
+                            client,
+                            payment_note,
+                            mode="financial",
+                            allow_external=True,
+                        )
+
+                with st.expander("Input submitted for analysis"):
+
+                    st.write("Original narration:", original_text)
+                    st.write("Processed narration:", text)
+
+                    if original_note:
+                        st.write("Original note:", original_note)
+                        st.write("Processed note:", payment_note)
+
                 if operation == "Live Prediction":
 
                     started = time.perf_counter()
@@ -628,6 +701,7 @@ def render_nlp_lab(client):
                     result = client.predict(
                         text,
                         mode=mode,
+                        payment_note=payment_note,
                     )
 
                     data = (
@@ -637,13 +711,17 @@ def render_nlp_lab(client):
 
                 elif operation == "Preprocessing":
 
-                    data = client.preprocess(text)
+                    data = client.preprocess(
+                        text,
+                        payment_note=payment_note,
+                    )
 
                 elif operation == "Explainable AI":
 
                     data = client.explain(
                         text,
                         top_k=top_k,
+                        payment_note=payment_note,
                     )
 
                 else:
@@ -657,6 +735,7 @@ def render_nlp_lab(client):
                         result = client.predict(
                             text,
                             mode=model,
+                            payment_note=payment_note,
                         )
 
                         data.append((
@@ -684,6 +763,23 @@ def render_nlp_lab(client):
         st.divider()
 
         data = saved["data"]
+
+        if operation == "Live Prediction":
+            nlp_details = data[0].get("nlp", {})
+
+        elif operation == "Preprocessing":
+            nlp_details = data
+
+        elif operation == "Explainable AI":
+            nlp_details = data.get("nlp", {})
+
+        else:
+            nlp_details = (
+                data[0][1].get("nlp", {})
+                if data else {}
+            )
+
+        render_context_enhancements(nlp_details)
 
         if operation == "Live Prediction":
 

@@ -1,4 +1,4 @@
-﻿"""Centralized REST API communication for FinSense AI."""
+"""Centralized REST API communication for FinSense AI."""
 
 import requests
 
@@ -294,35 +294,60 @@ class APIClient:
             f"/transactions/{transaction_id}/reviews",
         )
 
+    # Centralized spelling correction
+
+    def spellcheck(
+        self,
+        text,
+        mode="financial",
+        allow_external=False,
+    ):
+
+        return self.request(
+            "POST",
+            "/nlp/spellcheck",
+            json={
+                "text": text,
+                "mode": mode,
+                "allow_external": allow_external,
+            },
+            timeout=AI_TIMEOUT,
+        )
+
     # NLP laboratory
 
-    def preprocess(self, text):
+    def preprocess(self, text, payment_note=None):
 
         return self.request(
             "POST",
             "/nlp/preprocess",
-            json={"transaction_text": text},
+            json={
+                "transaction_text": text,
+                "payment_note": payment_note,
+            },
         )
 
-    def predict(self, text, mode="svm"):
+    def predict(self, text, mode="svm", payment_note=None):
 
         return self.request(
             "POST",
             "/nlp/predict",
             json={
                 "transaction_text": text,
+                "payment_note": payment_note,
                 "mode": mode,
             },
             timeout=AI_TIMEOUT,
         )
 
-    def explain(self, text, top_k=10):
+    def explain(self, text, top_k=10, payment_note=None):
 
         return self.request(
             "POST",
             "/nlp/explain",
             json={
                 "transaction_text": text,
+                "payment_note": payment_note,
                 "top_k": top_k,
             },
         )

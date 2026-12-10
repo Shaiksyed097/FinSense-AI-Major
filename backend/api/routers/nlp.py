@@ -1,4 +1,4 @@
-﻿"""NLP classification and explainability endpoints."""
+"""NLP classification and explainability endpoints."""
 
 from fastapi import APIRouter, Depends, HTTPException
 
@@ -32,7 +32,8 @@ def preprocess(
 ):
 
     return process_transaction(
-        request.transaction_text
+        request.transaction_text,
+        payment_note=request.payment_note,
     )
 
 
@@ -45,6 +46,7 @@ def predict(
     return predict_transaction(
         request.transaction_text,
         mode=request.mode,
+        payment_note=request.payment_note,
     )
 
 
@@ -59,6 +61,7 @@ def explain(
         return explain_transaction(
             request.transaction_text,
             top_k=request.top_k,
+            payment_note=request.payment_note,
         )
 
     except ValueError:
